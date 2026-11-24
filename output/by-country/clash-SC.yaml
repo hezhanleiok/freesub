@@ -15,50 +15,18 @@ proxies:
   reality-opts:
     public-key: R6mPqCsjZMWauci4LHw7Qp1LGKmBd-sxMXplyOn9bSQ
   servername: cloudflare-dns.com
-  client-fingerprint: firefox
-- name: 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
-  server: c353abt.es5.h1clayd.click
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2208b003-78b1-453c-b5ca-ce847ff0efd6
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: eYKLFr3Jz14re6BUiCNDujKxmUP4-SzCnSQvxVGfaCY
-    short-id: 3dcd74a8248d6bff
-  servername: c353abt.es5.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
-  server: a357e2g.es5.h1clayd.click
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2208b003-78b1-453c-b5ca-ce847ff0efd6
-  tls: true
-  reality-opts:
-    public-key: RBmtyb7WJzYMTHpRrlLwVk_dbSStfGds8dZtpTf6gAE
-    short-id: 23dda49556665b0d
-  servername: a357e2g.es5.h1clayd.click
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -5,37 +5,53 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇬 尼日利亚 (Nigeria) 01 - xiaohe
+  server: 157.254.38.210
+  port: 20051
+  udp: true
+  type: trojan
+  password: d7563108-615c-4338-a7bd-77f359869a4a
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+- name: 🇳🇬 尼日利亚 (Nigeria) 02 - xiaohe
+  server: sclass-b1.catcat321.com
+  port: 20051
+  udp: true
+  type: trojan
+  password: d7563108-615c-4338-a7bd-77f359869a4a
+  sni: sclass-b1.catcat321.com
+  skip-cert-verify: true
+- name: 🇳🇬 尼日利亚 (Nigeria) 03 - xiaohe
+  server: 157.254.38.210
+  port: 20103
+  udp: true
+  type: trojan
+  password: d7563108-615c-4338-a7bd-77f359869a4a
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+- name: 🇳🇬 尼日利亚 (Nigeria) 04 - xiaohe
+  server: sclass-c1.catcat321.com
+  port: 20051
+  udp: true
+  type: trojan
+  password: d9064589-74af-432a-9390-5d8a9da281bf
+  sni: hk.catxstar.com
+  skip-cert-verify: true
+- name: 🇳🇬 尼日利亚 (Nigeria) 05 - xiaohe
   server: sclass-01.catcat321.com
   port: 20103
   udp: true
   type: trojan
   password: d7563108-615c-4338-a7bd-77f359869a4a
   sni: hk.catxstar.com
-  skip-cert-verify: true
-- name: 🇳🇬 尼日利亚 (Nigeria) 02 - xiaohe
-  server: 157.254.38.210
+  skip-cert-verify: false
+- name: 🇳🇬 尼日利亚 (Nigeria) 06 - xiaohe
+  server: sclass-00.catcat321.com
   port: 20103
   udp: true
   type: trojan
-  password: d7563108-615c-4338-a7bd-77f359869a4a
-  sni: hk.catxstar.com
-  skip-cert-verify: false
-- name: 🇳🇬 尼日利亚 (Nigeria) 03 - xiaohe
-  server: 157.254.38.210
-  port: 20051
-  udp: true
-  type: trojan
   password: d9064589-74af-432a-9390-5d8a9da281bf
   sni: hk.catxstar.com
   skip-cert-verify: false
-- name: 🇳🇬 尼日利亚 (Nigeria) 04 - xiaohe
-  server: sclass-c2.catcat321.com
-  port: 20051
-  udp: true
-  type: trojan
-  password: d9064589-74af-432a-9390-5d8a9da281bf
-  sni: hk.catxstar.com
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -45,6 +61,8 @@ proxy-groups:
   - 🇳🇬 尼日利亚 (Nigeria) 02 - xiaohe
   - 🇳🇬 尼日利亚 (Nigeria) 03 - xiaohe
   - 🇳🇬 尼日利亚 (Nigeria) 04 - xiaohe
+  - 🇳🇬 尼日利亚 (Nigeria) 05 - xiaohe
+  - 🇳🇬 尼日利亚 (Nigeria) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -54,5 +72,7 @@ proxy-groups:
   - 🇳🇬 尼日利亚 (Nigeria) 02 - xiaohe
   - 🇳🇬 尼日利亚 (Nigeria) 03 - xiaohe
   - 🇳🇬 尼日利亚 (Nigeria) 04 - xiaohe
+  - 🇳🇬 尼日利亚 (Nigeria) 05 - xiaohe
+  - 🇳🇬 尼日利亚 (Nigeria) 06 - xiaohe
 rules:
 - MATCH,PROXIES
