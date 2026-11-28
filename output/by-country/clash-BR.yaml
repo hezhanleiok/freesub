@@ -29,20 +29,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇧🇷 BR 03 - wangyu
-  type: vless
-  server: 43.174.195.1
-  port: 443
-  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: kv.074167.xyz
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: kv.074167.xyz
-- name: 🇧🇷 BR 04 - wangyu
   type: vmess
   server: 103.14.27.207
   port: 1270
@@ -61,7 +47,6 @@ proxy-groups:
   - 🇧🇷 BR 01 - wangyu
   - 🇧🇷 BR 02 - wangyu
   - 🇧🇷 BR 03 - wangyu
-  - 🇧🇷 BR 04 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -70,6 +55,5 @@ proxy-groups:
   - 🇧🇷 BR 01 - wangyu
   - 🇧🇷 BR 02 - wangyu
   - 🇧🇷 BR 03 - wangyu
-  - 🇧🇷 BR 04 - wangyu
 rules:
 - MATCH,PROXIES
