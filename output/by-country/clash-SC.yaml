@@ -11,33 +11,17 @@ proxies:
   cipher: aes-256-gcm
   password: gj1+XKulKV0nmw6IThckOkkJh5DSM7+C
   udp: true
-- name: 🇸🇨 SC 02 - wangyu
-  type: vless
-  server: 136.234.179.41
-  port: 443
-  uuid: af74ebba-45ac-42de-93ad-795239baa870
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v9.timama.globalinetforallalwaysandneverbanyoubelieveme.com
-  network: ws
-  ws-opts:
-    path: /v9-timama-globalinetforallalwaysandneverbanyoubelieveme-com-ws
-    headers:
-      Host: 136.234.179.41
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇸🇨 SC 01 - wangyu
-  - 🇸🇨 SC 02 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇸🇨 SC 01 - wangyu
-  - 🇸🇨 SC 02 - wangyu
 rules:
 - MATCH,PROXIES

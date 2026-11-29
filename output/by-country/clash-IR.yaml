@@ -4,24 +4,27 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇪 IE 01 - wangyu
-  type: ss
-  server: 20.238.51.38
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: i7Tu4lelgmoMDEVd
+- name: 🇮🇷 IR 01 - wangyu
+  type: vmess
+  server: Ir.wbzo.ir
+  port: 2030
+  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: false
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇪 IE 01 - wangyu
+  - 🇮🇷 IR 01 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇪 IE 01 - wangyu
+  - 🇮🇷 IR 01 - wangyu
 rules:
 - MATCH,PROXIES

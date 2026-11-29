@@ -6,18 +6,17 @@ log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 - wangyu
   type: vless
-  server: 43.164.191.170
-  port: 443
-  uuid: db906786-8c49-4b17-9182-cea680ef954d
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: krd.80782636.xyz
   network: ws
   ws-opts:
-    path: /kw7x2mq9
+    path: /
     headers:
-      Host: krd.80782636.xyz
+      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 02 - wangyu
   type: vless
   server: 43.164.191.170
@@ -46,18 +45,12 @@ proxies:
     headers:
       Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 04 - wangyu
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  type: ss
+  server: 211.233.33.228
+  port: 8388
+  cipher: aes-256-gcm
+  password: qpowi_vip_tunnel_2026_secure
   udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 05 - wangyu
   type: vless
   server: 152.69.226.63
@@ -72,18 +65,15 @@ proxies:
     headers:
       Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 06 - wangyu
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  type: vmess
+  server: 140.238.2.250
+  port: 443
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  alterId: 0
+  cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 07 - wangyu
   type: vless
   server: 152.69.226.63
@@ -111,12 +101,32 @@ proxies:
     headers:
       Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 09 - wangyu
-  type: ss
-  server: 211.233.33.228
-  port: 8388
-  cipher: aes-256-gcm
-  password: qpowi_vip_tunnel_2026_secure
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 10 - wangyu
+  type: vless
+  server: 162.159.135.234
+  port: 443
+  uuid: 0e0582c8-4a9a-48eb-b877-b463a6ec38f1
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: realistic-artist-settled-ladder.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /vl-0e0582c8
+    headers:
+      Host: realistic-artist-settled-ladder.trycloudflare.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -131,6 +141,7 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 07 - wangyu
   - 🇰🇷 韩国 (South Korea) 08 - wangyu
   - 🇰🇷 韩国 (South Korea) 09 - wangyu
+  - 🇰🇷 韩国 (South Korea) 10 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -145,5 +156,6 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 07 - wangyu
   - 🇰🇷 韩国 (South Korea) 08 - wangyu
   - 🇰🇷 韩国 (South Korea) 09 - wangyu
+  - 🇰🇷 韩国 (South Korea) 10 - wangyu
 rules:
 - MATCH,PROXIES

@@ -6,6 +6,20 @@ log-level: info
 proxies:
 - name: 🇮🇩 ID 01 - wangyu
   type: vless
+  server: 110.232.84.214
+  port: 443
+  uuid: c3d91e48-6d7c-406d-aea3-b99c575dcd80
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: id1vpn.jagoanip.my.id
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: id1vpn.jagoanip.my.id
+- name: 🇮🇩 ID 02 - wangyu
+  type: vless
   server: 130.94.95.126
   port: 443
   uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
@@ -22,11 +36,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇮🇩 ID 01 - wangyu
+  - 🇮🇩 ID 02 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇮🇩 ID 01 - wangyu
+  - 🇮🇩 ID 02 - wangyu
 rules:
 - MATCH,PROXIES
