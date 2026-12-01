@@ -1,0 +1,58 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇹🇷 土耳其 (Turkey) 01 - wangyu
+  type: ss
+  server: tr.subscriptionservice.ir
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 02 - wangyu
+  type: vless
+  server: 188.132.174.62
+  port: 42238
+  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /websocket
+    headers:
+      Host: 188.132.174.62
+- name: 🇹🇷 土耳其 (Turkey) 03 - wangyu
+  type: vless
+  server: 104.239.72.115
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-280b0a7588b1
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 2rzim6eyu4cs.eizekdesu9es.workers.dev
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/280b0a7588b1/loc-3
+    headers:
+      Host: 2rzim6eyu4cs.eizekdesu9es.workers.dev
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇹🇷 土耳其 (Turkey) 01 - wangyu
+  - 🇹🇷 土耳其 (Turkey) 02 - wangyu
+  - 🇹🇷 土耳其 (Turkey) 03 - wangyu
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇹🇷 土耳其 (Turkey) 01 - wangyu
+  - 🇹🇷 土耳其 (Turkey) 02 - wangyu
+  - 🇹🇷 土耳其 (Turkey) 03 - wangyu
+rules:
+- MATCH,PROXIES

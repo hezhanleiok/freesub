@@ -6,6 +6,20 @@ log-level: info
 proxies:
 - name: 🇦🇺 澳大利亚 (Australia) 01 - wangyu
   type: vless
+  server: 104.18.155.229
+  port: 443
+  uuid: 42026ed0-7d74-4585-8e46-0fe6aa4d665a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.genflix.co.id.r3xxe.eu.cc
+  network: ws
+  ws-opts:
+    path: /au-do
+    headers:
+      Host: www.genflix.co.id.r3xxe.eu.cc
+- name: 🇦🇺 澳大利亚 (Australia) 02 - wangyu
+  type: vless
   server: 82.117.225.12
   port: 443
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
@@ -13,7 +27,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: kuruish.org
-- name: 🇦🇺 澳大利亚 (Australia) 02 - wangyu
+- name: 🇦🇺 澳大利亚 (Australia) 03 - wangyu
+  type: vless
+  server: 82.117.225.12
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
+- name: 🇦🇺 澳大利亚 (Australia) 04 - wangyu
+  type: vless
+  server: 82.117.225.12
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
+- name: 🇦🇺 澳大利亚 (Australia) 05 - wangyu
   type: vless
   server: 82.117.225.12
   port: 443
@@ -29,6 +61,9 @@ proxy-groups:
   - AUTO
   - 🇦🇺 澳大利亚 (Australia) 01 - wangyu
   - 🇦🇺 澳大利亚 (Australia) 02 - wangyu
+  - 🇦🇺 澳大利亚 (Australia) 03 - wangyu
+  - 🇦🇺 澳大利亚 (Australia) 04 - wangyu
+  - 🇦🇺 澳大利亚 (Australia) 05 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -36,5 +71,8 @@ proxy-groups:
   proxies:
   - 🇦🇺 澳大利亚 (Australia) 01 - wangyu
   - 🇦🇺 澳大利亚 (Australia) 02 - wangyu
+  - 🇦🇺 澳大利亚 (Australia) 03 - wangyu
+  - 🇦🇺 澳大利亚 (Australia) 04 - wangyu
+  - 🇦🇺 澳大利亚 (Australia) 05 - wangyu
 rules:
 - MATCH,PROXIES

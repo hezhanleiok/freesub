@@ -14,17 +14,71 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇹🇭 TH 02 - wangyu
+  type: vmess
+  server: 119.46.51.45
+  port: 37515
+  uuid: 9b76bc31-17a5-4454-934a-8d5fb602cd70
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇹🇭 TH 03 - wangyu
+  type: vmess
+  server: 119.46.51.45
+  port: 37515
+  uuid: 9b76bc31-17a5-4454-934a-8d5fb602cd70
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇹🇭 TH 04 - wangyu
+  type: vmess
+  server: 119.46.51.45
+  port: 37515
+  uuid: 9b76bc31-17a5-4454-934a-8d5fb602cd70
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇹🇭 TH 05 - wangyu
+  type: ss
+  server: 45.144.164.241
+  port: 1081
+  cipher: chacha20-ietf-poly1305
+  password: ilo6o4xrzbcphakg
+  udp: true
+- name: 🇹🇭 TH 06 - wangyu
+  type: ss
+  server: th-xi.giize.com
+  port: 1081
+  cipher: chacha20-ietf-poly1305
+  password: 7y5p39w3q87ndmj8
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇭 TH 01 - wangyu
+  - 🇹🇭 TH 02 - wangyu
+  - 🇹🇭 TH 03 - wangyu
+  - 🇹🇭 TH 04 - wangyu
+  - 🇹🇭 TH 05 - wangyu
+  - 🇹🇭 TH 06 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇭 TH 01 - wangyu
+  - 🇹🇭 TH 02 - wangyu
+  - 🇹🇭 TH 03 - wangyu
+  - 🇹🇭 TH 04 - wangyu
+  - 🇹🇭 TH 05 - wangyu
+  - 🇹🇭 TH 06 - wangyu
 rules:
 - MATCH,PROXIES

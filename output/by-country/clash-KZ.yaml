@@ -17,22 +17,8 @@ proxies:
   ws-opts:
     path: /vless/
     headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: 🇰🇿 KZ 02 - wangyu
-  type: vless
-  server: 38.107.234.57
-  port: 8443
-  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 3h-kazakhstan1.09vpn.com
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
       Host: 38.107.234.57
-- name: 🇰🇿 KZ 03 - wangyu
+- name: 🇰🇿 KZ 02 - wangyu
   type: vless
   server: 38.107.234.57
   port: 8443
@@ -53,7 +39,6 @@ proxy-groups:
   - AUTO
   - 🇰🇿 KZ 01 - wangyu
   - 🇰🇿 KZ 02 - wangyu
-  - 🇰🇿 KZ 03 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -61,6 +46,5 @@ proxy-groups:
   proxies:
   - 🇰🇿 KZ 01 - wangyu
   - 🇰🇿 KZ 02 - wangyu
-  - 🇰🇿 KZ 03 - wangyu
 rules:
 - MATCH,PROXIES
