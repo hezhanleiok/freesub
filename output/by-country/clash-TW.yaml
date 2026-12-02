@@ -6,16 +6,17 @@ log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - wangyu
   type: vless
-  server: 166.0.198.22
-  port: 443
-  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
+  server: 156.245.236.104
+  port: 59317
+  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  reality-opts:
-    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
-  servername: navi.bankrate.com
-  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /adac6223
+    headers:
+      Host: 156.245.236.104
 proxy-groups:
 - name: PROXIES
   type: select

@@ -5,12 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - wangyu
-  type: ss
-  server: 108.181.121.170
+  type: vless
+  server: 45.142.189.98
   port: 443
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
+  uuid: 8e898e7b-158d-4505-a490-8e7ee8a81767
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.iran-technology.com
+  network: ws
+  ws-opts:
+    path: /ZxCvBnM!2345qWeRtYui1EN
+    headers:
+      Host: www.iran-technology.com
 - name: 🇪🇸 西班牙 (Spain) 02 - wangyu
   type: vless
   server: 212.227.235.66
@@ -22,7 +29,7 @@ proxies:
   reality-opts:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
-  client-fingerprint: firefox
+  client-fingerprint: edge
 - name: 🇪🇸 西班牙 (Spain) 03 - wangyu
   type: vless
   server: 212.227.235.66
@@ -34,28 +41,21 @@ proxies:
   reality-opts:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
-  client-fingerprint: random
+  client-fingerprint: firefox
 - name: 🇪🇸 西班牙 (Spain) 04 - wangyu
-  type: vless
-  server: 196.196.149.80
+  type: ss
+  server: 108.181.121.170
   port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 7efBhLzPwoTtEC1GlukCdiTllobUfa2_XuAKNSLJx30
-  servername: b3cd32g.es1.h1clayd.click
-  client-fingerprint: chrome
 - name: 🇪🇸 西班牙 (Spain) 05 - wangyu
-  type: vless
-  server: 85.90.217.42
+  type: ss
+  server: 108.181.121.170
   port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 85.90.217.42
 proxy-groups:
 - name: PROXIES
   type: select

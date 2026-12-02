@@ -19,51 +19,17 @@ proxies:
     path: /arki?ed=2048
     headers:
       Host: ''
-- name: 🇨🇱 CL 02 - wangyu
-  type: vmess
-  server: 170.239.86.176
-  port: 40708
-  uuid: 53005ac8-eed1-4e32-8183-7152e099877a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /arki?ed=2048
-    headers:
-      Host: ''
-- name: 🇨🇱 CL 03 - wangyu
-  type: vmess
-  server: 170.239.86.176
-  port: 40708
-  uuid: 53005ac8-eed1-4e32-8183-7152e099877a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /arki?ed=2048
-    headers:
-      Host: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇨🇱 CL 01 - wangyu
-  - 🇨🇱 CL 02 - wangyu
-  - 🇨🇱 CL 03 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇨🇱 CL 01 - wangyu
-  - 🇨🇱 CL 02 - wangyu
-  - 🇨🇱 CL 03 - wangyu
 rules:
 - MATCH,PROXIES

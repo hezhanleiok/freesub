@@ -4,24 +4,27 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇷🇴 RO 01 - wangyu
-  type: ss
-  server: 82.152.132.211
-  port: 8044
-  cipher: chacha20-ietf-poly1305
-  password: k_WGcQ81J4umD9HJ2gyihbUEwOnfN_5q
+- name: 🇲🇽 MX 01 - wangyu
+  type: vmess
+  server: 38.60.224.173
+  port: 32153
+  uuid: 5cf1f470-3f70-4589-a2a4-4657ea3a1edf
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: false
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇷🇴 RO 01 - wangyu
+  - 🇲🇽 MX 01 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇴 RO 01 - wangyu
+  - 🇲🇽 MX 01 - wangyu
 rules:
 - MATCH,PROXIES
