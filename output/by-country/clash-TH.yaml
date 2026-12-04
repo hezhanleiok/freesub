@@ -8,6 +8,45 @@ proxies:
   type: vless
   server: aisplay.ais.co.th
   port: 80
+  uuid: 75af387f-99c5-47a8-9f1b-1eb9703a5707
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /pro
+    headers:
+      Host: d3ovxdam53bl8f.cloudfront.net
+- name: 🇹🇭 TH 02 - wangyu
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 75af387f-99c5-47a8-9f1b-1eb9703a5707
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /pro
+    headers:
+      Host: d3ovxdam53bl8f.cloudfront.net
+- name: 🇹🇭 TH 03 - wangyu
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /zaya
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
+- name: 🇹🇭 TH 04 - wangyu
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
   uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
   udp: true
   tls: false
@@ -23,11 +62,17 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇭 TH 01 - wangyu
+  - 🇹🇭 TH 02 - wangyu
+  - 🇹🇭 TH 03 - wangyu
+  - 🇹🇭 TH 04 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇭 TH 01 - wangyu
+  - 🇹🇭 TH 02 - wangyu
+  - 🇹🇭 TH 03 - wangyu
+  - 🇹🇭 TH 04 - wangyu
 rules:
 - MATCH,PROXIES
