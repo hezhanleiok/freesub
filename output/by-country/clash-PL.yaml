@@ -6,16 +6,13 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - wangyu
   type: vless
-  server: 196.196.148.247
+  server: 144.31.171.12
   port: 443
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
-  servername: 6bab49t.pl4.h1clayd.click
-  client-fingerprint: firefox
+  servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 02 - wangyu
   type: vless
   server: 144.31.171.12
@@ -34,6 +31,15 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 04 - wangyu
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
 proxy-groups:
 - name: PROXIES
   type: select
@@ -42,6 +48,7 @@ proxy-groups:
   - 🇵🇱 PL 01 - wangyu
   - 🇵🇱 PL 02 - wangyu
   - 🇵🇱 PL 03 - wangyu
+  - 🇵🇱 PL 04 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -50,5 +57,6 @@ proxy-groups:
   - 🇵🇱 PL 01 - wangyu
   - 🇵🇱 PL 02 - wangyu
   - 🇵🇱 PL 03 - wangyu
+  - 🇵🇱 PL 04 - wangyu
 rules:
 - MATCH,PROXIES

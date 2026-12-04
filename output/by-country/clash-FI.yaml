@@ -6,30 +6,6 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - wangyu
   type: vless
-  server: 13.141.36.22
-  port: 443
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ
-  servername: 6ff5f9t.fi7.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇫🇮 FI 02 - wangyu
-  type: vless
-  server: 45.92.143.1
-  port: 443
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ
-  servername: 6ff5f9t.fi7.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇫🇮 FI 03 - wangyu
-  type: vless
   server: 45.144.234.157
   port: 14430
   uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
@@ -47,15 +23,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇫🇮 FI 01 - wangyu
-  - 🇫🇮 FI 02 - wangyu
-  - 🇫🇮 FI 03 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇫🇮 FI 01 - wangyu
-  - 🇫🇮 FI 02 - wangyu
-  - 🇫🇮 FI 03 - wangyu
 rules:
 - MATCH,PROXIES
