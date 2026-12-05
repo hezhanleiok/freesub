@@ -4,13 +4,11 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇷 IR 01 - wangyu
-  type: vmess
-  server: fw.amazingworld.cfd
-  port: 2087
-  uuid: 7f3829ae-01c3-47f6-a98b-27e892669167
-  alterId: 0
-  cipher: auto
+- name: 🇹🇷 土耳其 (Turkey) 01 - wangyu
+  type: vless
+  server: 188.132.174.237
+  port: 44309
+  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
   udp: true
   tls: false
   skip-cert-verify: true
@@ -19,12 +17,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇮🇷 IR 01 - wangyu
+  - 🇹🇷 土耳其 (Turkey) 01 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇷 IR 01 - wangyu
+  - 🇹🇷 土耳其 (Turkey) 01 - wangyu
 rules:
 - MATCH,PROXIES
