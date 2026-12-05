@@ -1,0 +1,29 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇺🇸 美国 (United States) 01 (家宽) - wangyu
+  type: vless
+  server: 2.27.243.120
+  port: 443
+  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: germanyhetz.onlineblog.ir
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇺🇸 美国 (United States) 01 (家宽) - wangyu
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇺🇸 美国 (United States) 01 (家宽) - wangyu
+rules:
+- MATCH,PROXIES

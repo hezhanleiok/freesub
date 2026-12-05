@@ -6,22 +6,27 @@ log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - wangyu
   type: vless
-  server: 45.145.56.134
-  port: 443
-  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  server: 154.211.8.227
+  port: 2087
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: de5.omgcloud.ru
+  servername: proxy-34l.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxy-34l.pages.dev
 - name: 🇸🇨 SC 02 - wangyu
   type: vless
-  server: 45.145.56.134
+  server: 45.145.56.45
   port: 443
-  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: de5.omgcloud.ru
+  servername: 45.145.56.78
 - name: 🇸🇨 SC 03 - wangyu
   type: vless
   server: 45.145.56.134
@@ -33,14 +38,37 @@ proxies:
   servername: de5.omgcloud.ru
 - name: 🇸🇨 SC 04 - wangyu
   type: vless
-  server: 45.145.56.45
+  server: 45.145.56.134
   port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 45.145.56.78
+  servername: de5.omgcloud.ru
 - name: 🇸🇨 SC 05 - wangyu
+  type: vless
+  server: 45.145.56.134
+  port: 443
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: de5.omgcloud.ru
+- name: 🇸🇨 SC 06 - wangyu
+  type: vless
+  server: 154.218.15.250
+  port: 2083
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: proxy-1cu.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxy-1cu.pages.dev
+- name: 🇸🇨 SC 07 - wangyu
   type: vless
   server: 45.145.56.134
   port: 443
@@ -59,6 +87,8 @@ proxy-groups:
   - 🇸🇨 SC 03 - wangyu
   - 🇸🇨 SC 04 - wangyu
   - 🇸🇨 SC 05 - wangyu
+  - 🇸🇨 SC 06 - wangyu
+  - 🇸🇨 SC 07 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -69,5 +99,7 @@ proxy-groups:
   - 🇸🇨 SC 03 - wangyu
   - 🇸🇨 SC 04 - wangyu
   - 🇸🇨 SC 05 - wangyu
+  - 🇸🇨 SC 06 - wangyu
+  - 🇸🇨 SC 07 - wangyu
 rules:
 - MATCH,PROXIES
