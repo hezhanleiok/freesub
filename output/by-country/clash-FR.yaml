@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 - wangyu
   type: vmess
-  server: 46.105.222.155
+  server: 46.105.222.153
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -17,20 +17,19 @@ proxies:
   servername: ''
 - name: 🇫🇷 法国 (France) 02 - wangyu
   type: vless
-  server: 51.68.34.78
-  port: 20275
-  uuid: 1f6c7131-2910-4e5e-9703-e489c4da0031
+  server: 54.37.136.194
+  port: 2053
+  uuid: 9958519e-fd0b-4e73-8169-68d807f35c69
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless-5
-    headers:
-      Host: 51.68.34.78
+  reality-opts:
+    public-key: pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8
+  servername: www.apple.com
+  client-fingerprint: chrome
 - name: 🇫🇷 法国 (France) 03 - wangyu
   type: vmess
-  server: 46.105.222.155
+  server: 46.105.222.156
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -40,8 +39,15 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇫🇷 法国 (France) 04 - wangyu
+  type: ss
+  server: 23.162.152.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
+  udp: true
+- name: 🇫🇷 法国 (France) 05 - wangyu
   type: vmess
-  server: 46.105.222.153
+  server: 46.105.222.155
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -49,8 +55,38 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇫🇷 法国 (France) 05 - wangyu
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 06 - wangyu
+  type: vmess
+  server: 23.162.152.127
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 07 - wangyu
+  type: ss
+  server: 172.99.189.142
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 08 - wangyu
+  type: vless
+  server: 51.77.217.70
+  port: 2053
+  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
+  servername: www.cloudflare.com
+  client-fingerprint: edge
+- name: 🇫🇷 法国 (France) 09 - wangyu
   type: vmess
   server: 91.134.35.72
   port: 1270
@@ -61,52 +97,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 06 - wangyu
-  type: vless
-  server: dgmhuqm87ko3p.cloudfront.net
-  port: 443
-  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: dgmhuqm87ko3p.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dgmhuqm87ko3p.cloudfront.net
-- name: 🇫🇷 法国 (France) 07 - wangyu
-  type: vmess
-  server: 46.105.222.157
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇫🇷 法国 (France) 08 - wangyu
-  type: vmess
-  server: 79.137.99.183
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇫🇷 法国 (France) 09 - wangyu
-  type: ss
-  server: leviko-fr4843.shopingggg.ir
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ySGkGhr2sKHV
-  udp: true
 - name: 🇫🇷 法国 (France) 10 - wangyu
+  type: vless
+  server: 51.77.217.70
+  port: 2053
+  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
+  servername: www.cloudflare.com
+  client-fingerprint: safari
+- name: 🇫🇷 法国 (France) 11 - wangyu
   type: vmess
-  server: 46.105.222.155
+  server: 172.99.189.239
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -115,32 +120,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 11 - wangyu
-  type: vless
-  server: dgmhuqm87ko3p.cloudfront.net
-  port: 443
-  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: dgmhuqm87ko3p.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dgmhuqm87ko3p.cloudfront.net
 - name: 🇫🇷 法国 (France) 12 - wangyu
-  type: vmess
-  server: 46.105.222.155
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 13 - wangyu
   type: vmess
   server: 46.105.222.156
   port: 1270
@@ -150,69 +130,26 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
+- name: 🇫🇷 法国 (France) 13 - wangyu
+  type: ss
+  server: 38.109.228.110
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇫🇷 法国 (France) 14 - wangyu
-  type: vless
-  server: d1vz8dy683j0c3.cloudfront.net
-  port: 443
-  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  type: vmess
+  server: 46.105.222.155
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: d1vz8dy683j0c3.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: d1vz8dy683j0c3.cloudfront.net
+  servername: None
 - name: 🇫🇷 法国 (France) 15 - wangyu
-  type: vmess
-  server: 162.19.82.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 16 - wangyu
-  type: vmess
-  server: 172.99.189.239
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 17 - wangyu
-  type: vless
-  server: dgmhuqm87ko3p.cloudfront.net
-  port: 443
-  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: dgmhuqm87ko3p.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dgmhuqm87ko3p.cloudfront.net
-- name: 🇫🇷 法国 (France) 18 - wangyu
-  type: vmess
-  server: 172.99.189.239
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 19 - wangyu
   type: vmess
   server: 46.105.222.156
   port: 1270
@@ -223,34 +160,206 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 46.105.222.156
+- name: 🇫🇷 法国 (France) 16 - wangyu
+  type: ss
+  server: 167.17.64.175
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 17 - wangyu
+  type: vless
+  server: 51.77.217.70
+  port: 2053
+  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 18 - wangyu
+  type: vless
+  server: 18.65.40.49
+  port: 443
+  uuid: d9aeb9e5-754b-45f4-a940-94fbfd255c29
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: djb2br1cgydas.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: djb2br1cgydas.cloudfront.net
+- name: 🇫🇷 法国 (France) 19 - wangyu
+  type: vmess
+  server: 46.105.222.155
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇫🇷 法国 (France) 20 - wangyu
   type: ss
-  server: 167.17.64.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 21 - wangyu
-  type: ss
-  server: 172.99.189.142
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 22 - wangyu
-  type: ss
-  server: 23.162.152.245
+  server: leviko-fr4843.shopingggg.ir
   port: 443
   cipher: chacha20-ietf-poly1305
   password: ySGkGhr2sKHV
   udp: true
-- name: 🇫🇷 法国 (France) 23 - wangyu
+- name: 🇫🇷 法国 (France) 21 - wangyu
   type: ss
   server: 167.17.64.22
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇫🇷 法国 (France) 22 - wangyu
+  type: ss
+  server: 23.162.152.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 23 - wangyu
+  type: vmess
+  server: 46.105.222.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇫🇷 法国 (France) 24 - wangyu
+  type: vmess
+  server: 91.134.35.72
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 25 - wangyu
+  type: vmess
+  server: 46.105.222.155
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 26 - wangyu
+  type: vmess
+  server: 79.137.99.183
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 27 - wangyu
+  type: vmess
+  server: 46.105.222.156
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 28 - wangyu
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 29 - wangyu
+  type: vless
+  server: 45.80.215.8
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
+- name: 🇫🇷 法国 (France) 30 - wangyu
+  type: vless
+  server: 45.80.215.8
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
+- name: 🇫🇷 法国 (France) 31 - wangyu
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 32 - wangyu
+  type: ss
+  server: 172.99.189.142
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 33 - wangyu
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 34 - wangyu
+  type: vmess
+  server: 46.105.222.156
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 35 - wangyu
+  type: vmess
+  server: 172.99.189.239
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -279,6 +388,18 @@ proxy-groups:
   - 🇫🇷 法国 (France) 21 - wangyu
   - 🇫🇷 法国 (France) 22 - wangyu
   - 🇫🇷 法国 (France) 23 - wangyu
+  - 🇫🇷 法国 (France) 24 - wangyu
+  - 🇫🇷 法国 (France) 25 - wangyu
+  - 🇫🇷 法国 (France) 26 - wangyu
+  - 🇫🇷 法国 (France) 27 - wangyu
+  - 🇫🇷 法国 (France) 28 - wangyu
+  - 🇫🇷 法国 (France) 29 - wangyu
+  - 🇫🇷 法国 (France) 30 - wangyu
+  - 🇫🇷 法国 (France) 31 - wangyu
+  - 🇫🇷 法国 (France) 32 - wangyu
+  - 🇫🇷 法国 (France) 33 - wangyu
+  - 🇫🇷 法国 (France) 34 - wangyu
+  - 🇫🇷 法国 (France) 35 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -307,5 +428,17 @@ proxy-groups:
   - 🇫🇷 法国 (France) 21 - wangyu
   - 🇫🇷 法国 (France) 22 - wangyu
   - 🇫🇷 法国 (France) 23 - wangyu
+  - 🇫🇷 法国 (France) 24 - wangyu
+  - 🇫🇷 法国 (France) 25 - wangyu
+  - 🇫🇷 法国 (France) 26 - wangyu
+  - 🇫🇷 法国 (France) 27 - wangyu
+  - 🇫🇷 法国 (France) 28 - wangyu
+  - 🇫🇷 法国 (France) 29 - wangyu
+  - 🇫🇷 法国 (France) 30 - wangyu
+  - 🇫🇷 法国 (France) 31 - wangyu
+  - 🇫🇷 法国 (France) 32 - wangyu
+  - 🇫🇷 法国 (France) 33 - wangyu
+  - 🇫🇷 法国 (France) 34 - wangyu
+  - 🇫🇷 法国 (France) 35 - wangyu
 rules:
 - MATCH,PROXIES
