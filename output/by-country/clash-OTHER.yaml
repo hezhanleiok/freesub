@@ -6,29 +6,45 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - wangyu
   type: vless
-  server: 172.67.156.147
+  server: 104.16.79.73
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 92bc3b48-60a2-4a2a-8146-9fc471cfe1f5
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: jkafhkak.jy.edus.lovie.me
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /pg/lzy1258-5675ea7a3f631ef6
     headers:
-      Host: jp3.yohototo.top
+      Host: jkafhkak.jy.edus.lovie.me
+- name: 🌐 其他地区 (Other) 02 - wangyu
+  type: vless
+  server: 188.114.98.0
+  port: 443
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🌐 其他地区 (Other) 01 - wangyu
+  - 🌐 其他地区 (Other) 02 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🌐 其他地区 (Other) 01 - wangyu
+  - 🌐 其他地区 (Other) 02 - wangyu
 rules:
 - MATCH,PROXIES
