@@ -13,17 +13,33 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
+- name: 🇺🇸 美国 (United States) 02 (家宽) - wangyu
+  type: vless
+  server: cdn.664667.xyz
+  port: 443
+  uuid: fa9e2f53-e59c-44c6-8799-c33bb59aa42f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: baoke.664667.xyz
+  network: ws
+  ws-opts:
+    path: /u/special/video/HUNNHEIDFwkPFkZNEw8YFhZFSEpZWFRIQQkRFBJbG01DRFMVFRZWF1ZEDxFbFVsbTw9cWxBCQ1laXBsXQUVDDFUMAFZYAApQU09WFVcIUkQDC1BNQQEWRAxEWRoNCAAcWk4=
+    headers:
+      Host: baoke.664667.xyz
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - wangyu
+  - 🇺🇸 美国 (United States) 02 (家宽) - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - wangyu
+  - 🇺🇸 美国 (United States) 02 (家宽) - wangyu
 rules:
 - MATCH,PROXIES

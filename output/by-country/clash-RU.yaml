@@ -6,45 +6,29 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - wangyu
   type: vless
-  server: frame47.northcreek.top
+  server: 37.139.40.128
   port: 443
   uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: frame47.northcreek.top
+  servername: notes128.gazette.help
   network: ws
   ws-opts:
-    path: /api/frame/f47-nl
+    path: /api/notes/v128-fi
     headers:
-      Host: frame47.northcreek.top
-- name: 🇷🇺 俄罗斯 (Russia) 02 - wangyu
-  type: vless
-  server: 168.113.137.79
-  port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ridge79.nookandladle.xyz
-  network: ws
-  ws-opts:
-    path: /api/ridge/r79-nl
-    headers:
-      Host: ridge79.nookandladle.xyz
+      Host: notes128.gazette.help
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - wangyu
-  - 🇷🇺 俄罗斯 (Russia) 02 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - wangyu
-  - 🇷🇺 俄罗斯 (Russia) 02 - wangyu
 rules:
 - MATCH,PROXIES

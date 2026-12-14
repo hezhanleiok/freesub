@@ -18,33 +18,16 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: ''
+      Host: 156.245.232.239
 - name: 🇭🇰 中国香港 (Hong Kong) 02 - wangyu
   type: vless
-  server: 91.199.84.134
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  server: 154.36.144.92
+  port: 29935
+  uuid: 6f68a935-9741-4c8a-a776-7552b5c44382
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: speedtest.net
 - name: 🇭🇰 中国香港 (Hong Kong) 03 - wangyu
-  type: ss
-  server: 47.242.116.137
-  port: 10612
-  cipher: aes-256-gcm
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
-  udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - wangyu
-  type: vless
-  server: 91.199.84.134
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ekb.eg
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - wangyu
   type: vmess
   server: 156.245.232.239
   port: 35043
@@ -56,21 +39,82 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: ''
+    path: /
     headers:
-      Host: www.pubgmobile.com
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - wangyu
+      Host: 156.245.232.239
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - wangyu
   type: vless
-  server: 64.118.134.42
+  server: 154.36.144.92
+  port: 29935
+  uuid: 6f68a935-9741-4c8a-a776-7552b5c44382
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - wangyu
+  type: vmess
+  server: 47.86.90.31
   port: 443
-  uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI
-  servername: hk01.nube.mirrorspeed.com
-  client-fingerprint: chrome
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - wangyu
+  type: vless
+  server: 91.199.84.134
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speedtest.net
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - wangyu
+  type: ss
+  server: 47.242.116.137
+  port: 10612
+  cipher: aes-256-gcm
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - wangyu
+  type: vless
+  server: 91.199.84.134
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speedtest.net
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - wangyu
+  type: vmess
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - wangyu
+  type: vless
+  server: 91.199.84.134
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ekb.eg
 proxy-groups:
 - name: PROXIES
   type: select
@@ -82,6 +126,10 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 04 - wangyu
   - 🇭🇰 中国香港 (Hong Kong) 05 - wangyu
   - 🇭🇰 中国香港 (Hong Kong) 06 - wangyu
+  - 🇭🇰 中国香港 (Hong Kong) 07 - wangyu
+  - 🇭🇰 中国香港 (Hong Kong) 08 - wangyu
+  - 🇭🇰 中国香港 (Hong Kong) 09 - wangyu
+  - 🇭🇰 中国香港 (Hong Kong) 10 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -93,5 +141,9 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 04 - wangyu
   - 🇭🇰 中国香港 (Hong Kong) 05 - wangyu
   - 🇭🇰 中国香港 (Hong Kong) 06 - wangyu
+  - 🇭🇰 中国香港 (Hong Kong) 07 - wangyu
+  - 🇭🇰 中国香港 (Hong Kong) 08 - wangyu
+  - 🇭🇰 中国香港 (Hong Kong) 09 - wangyu
+  - 🇭🇰 中国香港 (Hong Kong) 10 - wangyu
 rules:
 - MATCH,PROXIES
