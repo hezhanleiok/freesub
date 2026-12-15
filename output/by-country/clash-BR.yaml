@@ -5,6 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 巴西 (Brazil) 01 - xiaohe
+  server: pl-35.cdcult.ru
+  port: 443
+  udp: true
+  type: vless
+  uuid: 019c3410-5bef-4be8-997b-41a80ce2391e
+  flow: xtls-rprx-vision
+  tls: true
+  servername: pl-35.cdcult.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇧🇷 巴西 (Brazil) 02 - xiaohe
   server: 103.14.27.207
   port: 1270
   udp: true
@@ -15,7 +26,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 02 - xiaohe
+- name: 🇧🇷 巴西 (Brazil) 03 - xiaohe
   server: 103.88.232.55
   port: 1270
   udp: true
@@ -33,6 +44,7 @@ proxy-groups:
   - AUTO
   - 🇧🇷 巴西 (Brazil) 01 - xiaohe
   - 🇧🇷 巴西 (Brazil) 02 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -40,5 +52,6 @@ proxy-groups:
   proxies:
   - 🇧🇷 巴西 (Brazil) 01 - xiaohe
   - 🇧🇷 巴西 (Brazil) 02 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 03 - xiaohe
 rules:
 - MATCH,PROXIES

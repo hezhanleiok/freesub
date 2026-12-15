@@ -1,0 +1,28 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇵🇭 菲律宾 (Philippines) 01 - xiaohe
+  server: op.bcv1.com
+  port: 11000
+  udp: true
+  type: trojan
+  password: 38208e6f-9957-403d-a363-ab64e9664262
+  sni: www.biliimg.com
+  skip-cert-verify: true
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇵🇭 菲律宾 (Philippines) 01 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇵🇭 菲律宾 (Philippines) 01 - xiaohe
+rules:
+- MATCH,PROXIES

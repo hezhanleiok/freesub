@@ -5,30 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
-  server: 201.4.100.9
-  port: 443
+  server: 169.40.37.218
+  port: 25330
   udp: true
   type: vless
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
-    short-id: 29ec2393169cc890
-  servername: betmenvpn.store
-  client-fingerprint: firefox
+    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+    short-id: d5ecb7f638c7d229
+  servername: 35752dr.es1.hopnode.icu
+  client-fingerprint: chrome
 - name: 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
-  server: 45.158.185.170
-  port: 443
+  server: 35752dr.es1.hopnode.icu
+  port: 25330
   udp: true
   type: vless
-  uuid: d7ab345b-c269-4add-812d-d63d6a6642df
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM
-  servername: pl3.omgcloud.ru
-  client-fingerprint: edge
+    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+    short-id: d5ecb7f638c7d229
+  servername: 35752dr.es1.hopnode.icu
+  client-fingerprint: random
 - name: 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
   server: 45.145.56.45
   port: 443
@@ -38,17 +39,53 @@ proxies:
   tls: true
   servername: 45.145.56.78
   skip-cert-verify: false
-  client-fingerprint: edge
   network: grpc
   grpc-opts:
     grpc-service-name: ''
 - name: 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
+  server: 199.19.77.70
+  port: 443
+  udp: true
+  type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+    short-id: 495b02e4ce9bacd3
+  servername: da1c91t.es2.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
+  server: 156.226.174.41
+  port: 8773
+  udp: true
+  type: trojan
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  sni: t21.emnode.top
+  skip-cert-verify: false
+- name: 🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe
+  server: t29.emnode.top
+  port: 3232
+  udp: true
+  type: trojan
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  sni: t29.emnode.top
+  skip-cert-verify: false
+- name: 🇸🇨 塞舌尔 (Seychelles) 07 - xiaohe
   server: 156.226.174.41
   port: 3232
   udp: true
   type: trojan
   password: afb659e0-ffab-471e-b682-696f8c5b3c47
   sni: t29.emnode.top
+  skip-cert-verify: false
+- name: 🇸🇨 塞舌尔 (Seychelles) 08 - xiaohe
+  server: t21.emnode.top
+  port: 8773
+  udp: true
+  type: trojan
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  sni: t21.emnode.top
   skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
@@ -59,6 +96,10 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
+  - 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
+  - 🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe
+  - 🇸🇨 塞舌尔 (Seychelles) 07 - xiaohe
+  - 🇸🇨 塞舌尔 (Seychelles) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -68,5 +109,9 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
+  - 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
+  - 🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe
+  - 🇸🇨 塞舌尔 (Seychelles) 07 - xiaohe
+  - 🇸🇨 塞舌尔 (Seychelles) 08 - xiaohe
 rules:
 - MATCH,PROXIES
