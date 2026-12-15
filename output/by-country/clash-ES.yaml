@@ -23,6 +23,18 @@ proxies:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
   client-fingerprint: firefox
+- name: 🇪🇸 西班牙 (Spain) 03 - wangyu
+  type: vless
+  server: 212.227.235.66
+  port: 2053
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+  servername: www.apple.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -30,6 +42,7 @@ proxy-groups:
   - AUTO
   - 🇪🇸 西班牙 (Spain) 01 - wangyu
   - 🇪🇸 西班牙 (Spain) 02 - wangyu
+  - 🇪🇸 西班牙 (Spain) 03 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -37,5 +50,6 @@ proxy-groups:
   proxies:
   - 🇪🇸 西班牙 (Spain) 01 - wangyu
   - 🇪🇸 西班牙 (Spain) 02 - wangyu
+  - 🇪🇸 西班牙 (Spain) 03 - wangyu
 rules:
 - MATCH,PROXIES

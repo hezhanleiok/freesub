@@ -6,7 +6,19 @@ log-level: info
 proxies:
 - name: 🇱🇹 LT 01 - wangyu
   type: vless
-  server: 45.15.179.54
+  server: bdc5a0t.lt3.h1clayd.click
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+  servername: bdc5a0t.lt3.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇱🇹 LT 02 - wangyu
+  type: vless
+  server: bdc5a0t.lt4.h1clayd.click
   port: 443
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   udp: true
@@ -16,17 +28,33 @@ proxies:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
   servername: bdc5a0t.lt4.h1clayd.click
   client-fingerprint: firefox
+- name: 🇱🇹 LT 03 - wangyu
+  type: vless
+  server: 45.88.183.55
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+  servername: bdc5a0t.lt3.h1clayd.click
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇱🇹 LT 01 - wangyu
+  - 🇱🇹 LT 02 - wangyu
+  - 🇱🇹 LT 03 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇱🇹 LT 01 - wangyu
+  - 🇱🇹 LT 02 - wangyu
+  - 🇱🇹 LT 03 - wangyu
 rules:
 - MATCH,PROXIES
