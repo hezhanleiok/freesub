@@ -12,12 +12,16 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇲🇩 MD 02 - wangyu
-  type: ss
-  server: 158.173.196.73
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 158.173.196.72
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇲🇩 MD 03 - wangyu
   type: vmess
   server: 158.173.196.72
@@ -40,6 +44,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇲🇩 MD 05 - wangyu
+  type: ss
+  server: 158.173.196.73
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +60,7 @@ proxy-groups:
   - 🇲🇩 MD 02 - wangyu
   - 🇲🇩 MD 03 - wangyu
   - 🇲🇩 MD 04 - wangyu
+  - 🇲🇩 MD 05 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -58,5 +70,6 @@ proxy-groups:
   - 🇲🇩 MD 02 - wangyu
   - 🇲🇩 MD 03 - wangyu
   - 🇲🇩 MD 04 - wangyu
+  - 🇲🇩 MD 05 - wangyu
 rules:
 - MATCH,PROXIES

@@ -6,10 +6,10 @@ log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - wangyu
   type: ss
-  server: 108.181.121.170
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
+  server: 93.177.115.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 02 - wangyu
   type: vmess
@@ -23,6 +23,38 @@ proxies:
   skip-cert-verify: true
   servername: 80.174.120.17
 - name: 🇪🇸 西班牙 (Spain) 03 - wangyu
+  type: ss
+  server: 93.177.115.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 04 - wangyu
+  type: ss
+  server: 108.181.121.178
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 05 - wangyu
+  type: vmess
+  server: 80.174.120.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 80.174.120.17
+- name: 🇪🇸 西班牙 (Spain) 06 - wangyu
+  type: ss
+  server: 108.181.121.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 07 - wangyu
   type: vless
   server: 212.227.235.66
   port: 2053
@@ -34,7 +66,7 @@ proxies:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
   client-fingerprint: firefox
-- name: 🇪🇸 西班牙 (Spain) 04 - wangyu
+- name: 🇪🇸 西班牙 (Spain) 08 - wangyu
   type: vmess
   server: 80.174.120.17
   port: 1270
@@ -44,7 +76,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 80.174.120.17
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -54,6 +86,10 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 02 - wangyu
   - 🇪🇸 西班牙 (Spain) 03 - wangyu
   - 🇪🇸 西班牙 (Spain) 04 - wangyu
+  - 🇪🇸 西班牙 (Spain) 05 - wangyu
+  - 🇪🇸 西班牙 (Spain) 06 - wangyu
+  - 🇪🇸 西班牙 (Spain) 07 - wangyu
+  - 🇪🇸 西班牙 (Spain) 08 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -63,5 +99,9 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 02 - wangyu
   - 🇪🇸 西班牙 (Spain) 03 - wangyu
   - 🇪🇸 西班牙 (Spain) 04 - wangyu
+  - 🇪🇸 西班牙 (Spain) 05 - wangyu
+  - 🇪🇸 西班牙 (Spain) 06 - wangyu
+  - 🇪🇸 西班牙 (Spain) 07 - wangyu
+  - 🇪🇸 西班牙 (Spain) 08 - wangyu
 rules:
 - MATCH,PROXIES

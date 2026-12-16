@@ -6,16 +6,12 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - wangyu
   type: vless
-  server: 95.216.27.15
-  port: 2054
-  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-  servername: www.google.com
-  client-fingerprint: chrome
 - name: 🇫🇮 FI 02 - wangyu
   type: vless
   server: 65.109.182.74
@@ -42,55 +38,13 @@ proxies:
   skip-cert-verify: true
 - name: 🇫🇮 FI 05 - wangyu
   type: vless
-  server: 95.216.27.15
-  port: 2054
-  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-  servername: www.google.com
-  client-fingerprint: chrome
 - name: 🇫🇮 FI 06 - wangyu
-  type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇫🇮 FI 07 - wangyu
-  type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇫🇮 FI 08 - wangyu
-  type: vless
-  server: walletcentral.newbuzideas.org
-  port: 443
-  uuid: 3245bd1b-dad2-4148-9a23-faa461089239
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: walletcentral.newbuzideas.org
-  network: ws
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: walletcentral.newbuzideas.org
-- name: 🇫🇮 FI 09 - wangyu
-  type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇫🇮 FI 10 - wangyu
   type: ss
   server: 213.176.92.148
   port: 40647
@@ -108,10 +62,6 @@ proxy-groups:
   - 🇫🇮 FI 04 - wangyu
   - 🇫🇮 FI 05 - wangyu
   - 🇫🇮 FI 06 - wangyu
-  - 🇫🇮 FI 07 - wangyu
-  - 🇫🇮 FI 08 - wangyu
-  - 🇫🇮 FI 09 - wangyu
-  - 🇫🇮 FI 10 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -123,9 +73,5 @@ proxy-groups:
   - 🇫🇮 FI 04 - wangyu
   - 🇫🇮 FI 05 - wangyu
   - 🇫🇮 FI 06 - wangyu
-  - 🇫🇮 FI 07 - wangyu
-  - 🇫🇮 FI 08 - wangyu
-  - 🇫🇮 FI 09 - wangyu
-  - 🇫🇮 FI 10 - wangyu
 rules:
 - MATCH,PROXIES

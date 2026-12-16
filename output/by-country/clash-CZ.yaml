@@ -12,6 +12,18 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇿 CZ 02 - wangyu
+  type: vless
+  server: 95.182.80.144
+  port: 8443
+  uuid: 2db97b2a-8ce7-484c-99b2-51d96e563937
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI
+  servername: www.speedtest.net
+  client-fingerprint: chrome
+- name: 🇨🇿 CZ 03 - wangyu
   type: ss
   server: 152.233.16.130
   port: 19999
@@ -25,6 +37,7 @@ proxy-groups:
   - AUTO
   - 🇨🇿 CZ 01 - wangyu
   - 🇨🇿 CZ 02 - wangyu
+  - 🇨🇿 CZ 03 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -32,5 +45,6 @@ proxy-groups:
   proxies:
   - 🇨🇿 CZ 01 - wangyu
   - 🇨🇿 CZ 02 - wangyu
+  - 🇨🇿 CZ 03 - wangyu
 rules:
 - MATCH,PROXIES
