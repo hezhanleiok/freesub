@@ -5,28 +5,53 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇬 BG 01 - wangyu
-  type: vless
-  server: p2real4.greewebservices.ir
-  port: 1340
-  uuid: 0dae9c97-b08e-498b-8d9e-84ac68b82cc1
+  type: vmess
+  server: 82.22.99.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
-  servername: play.googleapis.com
-  client-fingerprint: chrome
+  servername: 82.22.99.6
+- name: 🇧🇬 BG 02 - wangyu
+  type: vmess
+  server: 82.22.99.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.22.99.6
+- name: 🇧🇬 BG 03 - wangyu
+  type: vmess
+  server: 82.22.99.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇧🇬 BG 01 - wangyu
+  - 🇧🇬 BG 02 - wangyu
+  - 🇧🇬 BG 03 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇧🇬 BG 01 - wangyu
+  - 🇧🇬 BG 02 - wangyu
+  - 🇧🇬 BG 03 - wangyu
 rules:
 - MATCH,PROXIES

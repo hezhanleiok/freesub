@@ -4,20 +4,18 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽) - wangyu
+- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - wangyu
   type: vless
-  server: 185.193.29.123
+  server: 210.0.244.253
   port: 443
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: notls.lukongtou.eu.org
-  network: ws
-  ws-opts:
-    path: Telegram-WangCai2🇨🇳
-    headers:
-      Host: notls.lukongtou.eu.org
+  reality-opts:
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+  servername: cloudflare.com
+  client-fingerprint: firefox
 - name: 🇺🇸 美国 (United States) 02 (家宽) - wangyu
   type: vless
   server: 2.27.243.120
@@ -32,14 +30,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽) - wangyu
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - wangyu
   - 🇺🇸 美国 (United States) 02 (家宽) - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽) - wangyu
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - wangyu
   - 🇺🇸 美国 (United States) 02 (家宽) - wangyu
 rules:
 - MATCH,PROXIES
