@@ -6,7 +6,21 @@ log-level: info
 proxies:
 - name: 🇺🇦 UA 01 - wangyu
   type: ss
+  server: 194.38.23.137
+  port: 51348
+  cipher: chacha20-ietf-poly1305
+  password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
+  udp: true
+- name: 🇺🇦 UA 02 - wangyu
+  type: ss
   server: 178.94.237.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 03 - wangyu
+  type: ss
+  server: 185.164.175.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -17,11 +31,15 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇺🇦 UA 01 - wangyu
+  - 🇺🇦 UA 02 - wangyu
+  - 🇺🇦 UA 03 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇺🇦 UA 01 - wangyu
+  - 🇺🇦 UA 02 - wangyu
+  - 🇺🇦 UA 03 - wangyu
 rules:
 - MATCH,PROXIES

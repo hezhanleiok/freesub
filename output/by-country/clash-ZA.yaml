@@ -14,22 +14,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 161.123.241.15
+  servername: ''
 - name: 🇿🇦 ZA 02 - wangyu
-  type: ss
-  server: 161.123.241.15
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇿🇦 ZA 03 - wangyu
-  type: ss
-  server: 102.37.156.224
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  udp: true
-- name: 🇿🇦 ZA 04 - wangyu
   type: vmess
   server: 161.123.241.15
   port: 1270
@@ -40,19 +26,26 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 161.123.241.15
-- name: 🇿🇦 ZA 05 - wangyu
+- name: 🇿🇦 ZA 03 - wangyu
   type: ss
   server: 102.133.165.160
   port: 16233
   cipher: chacha20-ietf-poly1305
   password: Xsy8Ox4yOV3xLlpxtjzs3X
   udp: true
-- name: 🇿🇦 ZA 06 - wangyu
+- name: 🇿🇦 ZA 04 - wangyu
   type: ss
   server: 161.123.241.15
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇿🇦 ZA 05 - wangyu
+  type: ss
+  server: 102.37.156.224
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -64,7 +57,6 @@ proxy-groups:
   - 🇿🇦 ZA 03 - wangyu
   - 🇿🇦 ZA 04 - wangyu
   - 🇿🇦 ZA 05 - wangyu
-  - 🇿🇦 ZA 06 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -75,6 +67,5 @@ proxy-groups:
   - 🇿🇦 ZA 03 - wangyu
   - 🇿🇦 ZA 04 - wangyu
   - 🇿🇦 ZA 05 - wangyu
-  - 🇿🇦 ZA 06 - wangyu
 rules:
 - MATCH,PROXIES

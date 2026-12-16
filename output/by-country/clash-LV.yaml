@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - wangyu
   type: vmess
-  server: 87.82.206.15
-  port: 11371
+  server: 87.82.206.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -48,62 +48,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇻 LV 05 - wangyu
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 06 - wangyu
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
-- name: 🇱🇻 LV 07 - wangyu
-  type: vless
-  server: 45.38.143.210
-  port: 30584
-  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
-  servername: m.vk.com
-  client-fingerprint: edge
-- name: 🇱🇻 LV 08 - wangyu
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
-- name: 🇱🇻 LV 09 - wangyu
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -113,11 +57,6 @@ proxy-groups:
   - 🇱🇻 LV 02 - wangyu
   - 🇱🇻 LV 03 - wangyu
   - 🇱🇻 LV 04 - wangyu
-  - 🇱🇻 LV 05 - wangyu
-  - 🇱🇻 LV 06 - wangyu
-  - 🇱🇻 LV 07 - wangyu
-  - 🇱🇻 LV 08 - wangyu
-  - 🇱🇻 LV 09 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -127,10 +66,5 @@ proxy-groups:
   - 🇱🇻 LV 02 - wangyu
   - 🇱🇻 LV 03 - wangyu
   - 🇱🇻 LV 04 - wangyu
-  - 🇱🇻 LV 05 - wangyu
-  - 🇱🇻 LV 06 - wangyu
-  - 🇱🇻 LV 07 - wangyu
-  - 🇱🇻 LV 08 - wangyu
-  - 🇱🇻 LV 09 - wangyu
 rules:
 - MATCH,PROXIES

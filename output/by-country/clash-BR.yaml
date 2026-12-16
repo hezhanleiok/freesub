@@ -5,55 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - wangyu
-  type: vless
-  server: 43.174.195.1
-  port: 443
-  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: kv.074167.xyz
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: kv.074167.xyz
-- name: 🇧🇷 BR 02 - wangyu
   type: vmess
   server: 103.14.27.207
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇷 BR 03 - wangyu
-  type: vmess
-  server: 103.14.27.239
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 103.14.27.239
-- name: 🇧🇷 BR 04 - wangyu
-  type: vmess
-  server: 103.14.27.239
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 103.14.27.239
-- name: 🇧🇷 BR 05 - wangyu
-  type: vmess
-  server: 103.88.232.55
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -68,19 +21,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇧🇷 BR 01 - wangyu
-  - 🇧🇷 BR 02 - wangyu
-  - 🇧🇷 BR 03 - wangyu
-  - 🇧🇷 BR 04 - wangyu
-  - 🇧🇷 BR 05 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇧🇷 BR 01 - wangyu
-  - 🇧🇷 BR 02 - wangyu
-  - 🇧🇷 BR 03 - wangyu
-  - 🇧🇷 BR 04 - wangyu
-  - 🇧🇷 BR 05 - wangyu
 rules:
 - MATCH,PROXIES
