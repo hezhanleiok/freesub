@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 03 - wangyu
   type: vmess
   server: 147.136.86.6
@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 05 - wangyu
   type: vmess
   server: 147.136.86.6
@@ -80,7 +80,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 08 - wangyu
   type: vmess
   server: 147.136.86.6
@@ -91,7 +91,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 09 - wangyu
   type: vmess
   server: 147.136.86.6
@@ -114,17 +114,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇳🇵 NP 11 - wangyu
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -140,7 +129,6 @@ proxy-groups:
   - 🇳🇵 NP 08 - wangyu
   - 🇳🇵 NP 09 - wangyu
   - 🇳🇵 NP 10 - wangyu
-  - 🇳🇵 NP 11 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -156,6 +144,5 @@ proxy-groups:
   - 🇳🇵 NP 08 - wangyu
   - 🇳🇵 NP 09 - wangyu
   - 🇳🇵 NP 10 - wangyu
-  - 🇳🇵 NP 11 - wangyu
 rules:
 - MATCH,PROXIES

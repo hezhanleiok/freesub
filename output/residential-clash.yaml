@@ -4,18 +4,20 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - wangyu
+- name: 🇳🇱 荷兰 (Netherlands) 01 (家宽) - wangyu
   type: vless
-  server: 210.0.244.253
+  server: 162.159.152.4
   port: 443
-  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
-  servername: cloudflare.com
-  client-fingerprint: firefox
+  servername: rayan-007.maxima.dpdns.org
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: rayan-007.maxima.dpdns.org
 - name: 🇺🇸 美国 (United States) 02 (家宽) - wangyu
   type: vless
   server: 2.27.243.120
@@ -37,21 +39,35 @@ proxies:
     public-key: 4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4
   servername: www.tesla.com
   client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - wangyu
+  type: vless
+  server: 210.0.244.253
+  port: 443
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+  servername: cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - wangyu
+  - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - wangyu
   - 🇺🇸 美国 (United States) 02 (家宽) - wangyu
   - 🇯🇵 日本 (Japan) 03 (家宽) - wangyu
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - wangyu
+  - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - wangyu
   - 🇺🇸 美国 (United States) 02 (家宽) - wangyu
   - 🇯🇵 日本 (Japan) 03 (家宽) - wangyu
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - wangyu
 rules:
 - MATCH,PROXIES

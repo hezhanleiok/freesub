@@ -5,52 +5,9 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇬 EG 01 - wangyu
-  type: ss
-  server: 87.83.235.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇬 EG 02 - wangyu
-  type: ss
-  server: leviko-eg7467.shopingggg.ir
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇬 EG 03 - wangyu
-  type: ss
-  server: 87.83.235.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇬 EG 04 - wangyu
   type: vmess
-  server: 87.83.235.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.83.235.8
-- name: 🇪🇬 EG 05 - wangyu
-  type: vmess
-  server: 87.83.235.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.83.235.8
-- name: 🇪🇬 EG 06 - wangyu
-  type: vmess
-  server: 87.83.235.8
-  port: 1270
+  server: 87.83.235.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -58,6 +15,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇪🇬 EG 02 - wangyu
+  type: ss
+  server: 87.83.235.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇬 EG 03 - wangyu
+  type: ss
+  server: leviko-eg7467.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -66,9 +37,6 @@ proxy-groups:
   - 🇪🇬 EG 01 - wangyu
   - 🇪🇬 EG 02 - wangyu
   - 🇪🇬 EG 03 - wangyu
-  - 🇪🇬 EG 04 - wangyu
-  - 🇪🇬 EG 05 - wangyu
-  - 🇪🇬 EG 06 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -77,8 +45,5 @@ proxy-groups:
   - 🇪🇬 EG 01 - wangyu
   - 🇪🇬 EG 02 - wangyu
   - 🇪🇬 EG 03 - wangyu
-  - 🇪🇬 EG 04 - wangyu
-  - 🇪🇬 EG 05 - wangyu
-  - 🇪🇬 EG 06 - wangyu
 rules:
 - MATCH,PROXIES

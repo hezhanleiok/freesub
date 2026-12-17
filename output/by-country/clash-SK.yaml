@@ -6,6 +6,17 @@ log-level: info
 proxies:
 - name: 🇸🇰 SK 01 - wangyu
   type: vmess
+  server: 178.83.150.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 02 - wangyu
+  type: vmess
   server: 178.83.150.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,17 +26,32 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 178.83.150.6
+- name: 🇸🇰 SK 03 - wangyu
+  type: vmess
+  server: 217.79.119.67
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇸🇰 SK 01 - wangyu
+  - 🇸🇰 SK 02 - wangyu
+  - 🇸🇰 SK 03 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇸🇰 SK 01 - wangyu
+  - 🇸🇰 SK 02 - wangyu
+  - 🇸🇰 SK 03 - wangyu
 rules:
 - MATCH,PROXIES

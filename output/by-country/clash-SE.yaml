@@ -16,31 +16,13 @@ proxies:
   skip-cert-verify: true
   servername: 151.247.88.8
 - name: 🇸🇪 SE 02 - wangyu
-  type: vmess
-  server: 151.247.88.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 03 - wangyu
   type: ss
   server: 138.199.55.243
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 04 - wangyu
-  type: ss
-  server: 45.159.13.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 05 - wangyu
+- name: 🇸🇪 SE 03 - wangyu
   type: vmess
   server: 151.247.88.44
   port: 1270
@@ -51,51 +33,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.247.88.44
-- name: 🇸🇪 SE 06 - wangyu
-  type: vmess
-  server: 151.247.88.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇸🇪 SE 04 - wangyu
+  type: ss
+  server: 45.159.13.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 07 - wangyu
-  type: vmess
-  server: 151.247.88.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 08 - wangyu
-  type: vmess
-  server: 151.247.88.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 09 - wangyu
-  type: vmess
-  server: 151.247.88.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 10 - wangyu
+- name: 🇸🇪 SE 05 - wangyu
   type: vmess
   server: 62.93.166.184
   port: 1270
@@ -106,7 +51,29 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇸🇪 SE 11 - wangyu
+- name: 🇸🇪 SE 06 - wangyu
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 07 - wangyu
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 08 - wangyu
   type: vmess
   server: 138.199.55.230
   port: 1270
@@ -117,17 +84,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇸🇪 SE 12 - wangyu
-  type: vmess
-  server: 62.93.166.180
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -141,10 +97,6 @@ proxy-groups:
   - 🇸🇪 SE 06 - wangyu
   - 🇸🇪 SE 07 - wangyu
   - 🇸🇪 SE 08 - wangyu
-  - 🇸🇪 SE 09 - wangyu
-  - 🇸🇪 SE 10 - wangyu
-  - 🇸🇪 SE 11 - wangyu
-  - 🇸🇪 SE 12 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -158,9 +110,5 @@ proxy-groups:
   - 🇸🇪 SE 06 - wangyu
   - 🇸🇪 SE 07 - wangyu
   - 🇸🇪 SE 08 - wangyu
-  - 🇸🇪 SE 09 - wangyu
-  - 🇸🇪 SE 10 - wangyu
-  - 🇸🇪 SE 11 - wangyu
-  - 🇸🇪 SE 12 - wangyu
 rules:
 - MATCH,PROXIES
