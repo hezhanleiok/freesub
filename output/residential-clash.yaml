@@ -4,18 +4,15 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01 (家宽) - wangyu
+- name: 🇺🇸 美国 (United States) 01 (家宽) - wangyu
   type: vless
-  server: 35.212.159.236
-  port: 59098
-  uuid: d64cd1db-0720-4139-b366-ad6803ae53e3
+  server: 2.27.243.120
+  port: 443
+  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: 4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4
-  servername: www.tesla.com
-  client-fingerprint: firefox
+  servername: germanyhetz.onlineblog.ir
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - wangyu
   type: vless
   server: 210.0.244.253
@@ -27,31 +24,20 @@ proxies:
   reality-opts:
     public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 03 (家宽) - wangyu
-  type: vless
-  server: 2.27.243.120
-  port: 443
-  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: germanyhetz.onlineblog.ir
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01 (家宽) - wangyu
+  - 🇺🇸 美国 (United States) 01 (家宽) - wangyu
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - wangyu
-  - 🇺🇸 美国 (United States) 03 (家宽) - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01 (家宽) - wangyu
+  - 🇺🇸 美国 (United States) 01 (家宽) - wangyu
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - wangyu
-  - 🇺🇸 美国 (United States) 03 (家宽) - wangyu
 rules:
 - MATCH,PROXIES

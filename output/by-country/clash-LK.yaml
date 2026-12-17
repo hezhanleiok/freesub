@@ -17,7 +17,7 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 02 - wangyu
   type: vless
-  server: 172.67.75.172
+  server: 104.26.12.54
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -51,19 +51,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇰 LK 05 - wangyu
-  type: vless
-  server: 104.26.12.54
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 06 - wangyu
   type: vmess
   server: 158.173.246.98
   port: 11371
@@ -74,9 +61,22 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇰 LK 07 - wangyu
+- name: 🇱🇰 LK 06 - wangyu
   type: vless
   server: 104.16.148.244
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 07 - wangyu
+  type: vless
+  server: 104.18.20.69
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -134,19 +134,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇰 LK 12 - wangyu
-  type: vless
-  server: support.zoom.us
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 13 - wangyu
   type: vmess
   server: 158.173.246.98
   port: 11371
@@ -157,7 +144,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇰 LK 14 - wangyu
+- name: 🇱🇰 LK 13 - wangyu
   type: vless
   server: 172.67.75.172
   port: 8080
@@ -170,7 +157,7 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 15 - wangyu
+- name: 🇱🇰 LK 14 - wangyu
   type: vmess
   server: 158.173.246.98
   port: 11371
@@ -181,19 +168,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇰 LK 16 - wangyu
-  type: vless
-  server: 104.18.20.69
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
 proxy-groups:
 - name: PROXIES
   type: select
@@ -213,8 +187,6 @@ proxy-groups:
   - 🇱🇰 LK 12 - wangyu
   - 🇱🇰 LK 13 - wangyu
   - 🇱🇰 LK 14 - wangyu
-  - 🇱🇰 LK 15 - wangyu
-  - 🇱🇰 LK 16 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -234,7 +206,5 @@ proxy-groups:
   - 🇱🇰 LK 12 - wangyu
   - 🇱🇰 LK 13 - wangyu
   - 🇱🇰 LK 14 - wangyu
-  - 🇱🇰 LK 15 - wangyu
-  - 🇱🇰 LK 16 - wangyu
 rules:
 - MATCH,PROXIES

@@ -5,8 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - wangyu
+  type: ss
+  server: 45.159.13.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 02 - wangyu
   type: vmess
-  server: 151.247.88.8
+  server: 62.93.166.184
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,15 +21,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.247.88.8
-- name: 🇸🇪 SE 02 - wangyu
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 03 - wangyu
   type: ss
   server: 45.159.13.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 03 - wangyu
+- name: 🇸🇪 SE 04 - wangyu
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 05 - wangyu
   type: vmess
   server: 62.93.166.184
   port: 1270
@@ -33,36 +47,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 04 - wangyu
-  type: ss
-  server: 138.199.55.243
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 05 - wangyu
-  type: vmess
-  server: 138.199.55.230
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇸🇪 SE 06 - wangyu
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 07 - wangyu
   type: vmess
   server: 151.247.88.87
   port: 11371
@@ -73,9 +58,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.247.88.87
-- name: 🇸🇪 SE 08 - wangyu
+- name: 🇸🇪 SE 07 - wangyu
   type: vmess
-  server: 62.93.166.184
+  server: 151.247.88.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -83,7 +68,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 151.247.88.8
 proxy-groups:
 - name: PROXIES
   type: select
@@ -96,7 +81,6 @@ proxy-groups:
   - 🇸🇪 SE 05 - wangyu
   - 🇸🇪 SE 06 - wangyu
   - 🇸🇪 SE 07 - wangyu
-  - 🇸🇪 SE 08 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -109,6 +93,5 @@ proxy-groups:
   - 🇸🇪 SE 05 - wangyu
   - 🇸🇪 SE 06 - wangyu
   - 🇸🇪 SE 07 - wangyu
-  - 🇸🇪 SE 08 - wangyu
 rules:
 - MATCH,PROXIES

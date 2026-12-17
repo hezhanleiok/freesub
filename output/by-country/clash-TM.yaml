@@ -26,28 +26,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 212.60.154.15
-- name: 🇹🇲 TM 03 - wangyu
-  type: vmess
-  server: 212.60.154.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇲 TM 04 - wangyu
-  type: vmess
-  server: 212.60.154.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 212.60.154.15
 proxy-groups:
 - name: PROXIES
   type: select
@@ -55,8 +33,6 @@ proxy-groups:
   - AUTO
   - 🇹🇲 TM 01 - wangyu
   - 🇹🇲 TM 02 - wangyu
-  - 🇹🇲 TM 03 - wangyu
-  - 🇹🇲 TM 04 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -64,7 +40,5 @@ proxy-groups:
   proxies:
   - 🇹🇲 TM 01 - wangyu
   - 🇹🇲 TM 02 - wangyu
-  - 🇹🇲 TM 03 - wangyu
-  - 🇹🇲 TM 04 - wangyu
 rules:
 - MATCH,PROXIES
