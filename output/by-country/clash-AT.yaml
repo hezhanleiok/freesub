@@ -6,12 +6,19 @@ log-level: info
 proxies:
 - name: 🇦🇹 AT 01 - wangyu
   type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
+- name: 🇦🇹 AT 02 - wangyu
+  type: ss
   server: 82.110.60.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇹 AT 02 - wangyu
+- name: 🇦🇹 AT 03 - wangyu
   type: vmess
   server: 31.77.117.17
   port: 1270
@@ -22,16 +29,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 31.77.117.17
-- name: 🇦🇹 AT 03 - wangyu
-  type: ss
-  server: 154.47.19.43
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇦🇹 AT 04 - wangyu
   type: vmess
-  server: 154.47.19.45
+  server: 82.110.60.96
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -39,10 +39,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.110.60.96
 - name: 🇦🇹 AT 05 - wangyu
   type: vmess
-  server: 95.177.87.58
+  server: 154.47.19.225
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -50,7 +50,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 95.177.87.58
+  servername: xmfhlpy.com
 - name: 🇦🇹 AT 06 - wangyu
   type: vmess
   server: 154.47.19.225
@@ -64,15 +64,15 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 07 - wangyu
   type: vmess
-  server: 82.110.60.96
-  port: 11371
+  server: 95.177.87.58
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.110.60.96
+  servername: 95.177.87.58
 - name: 🇦🇹 AT 08 - wangyu
   type: vmess
   server: 95.177.87.46
@@ -85,24 +85,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇦🇹 AT 09 - wangyu
-  type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  udp: true
-- name: 🇦🇹 AT 10 - wangyu
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇦🇹 AT 11 - wangyu
   type: vmess
   server: 82.110.60.96
   port: 11371
@@ -113,6 +95,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.110.60.96
+- name: 🇦🇹 AT 10 - wangyu
+  type: ss
+  server: 154.47.19.43
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 11 - wangyu
+  type: vmess
+  server: 154.47.19.45
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select

@@ -16,6 +16,13 @@ proxies:
   skip-cert-verify: true
   servername: None
 - name: 🇳🇴 NO 02 - wangyu
+  type: ss
+  server: 217.79.117.20
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇴 NO 03 - wangyu
   type: vmess
   server: 82.40.51.17
   port: 1270
@@ -33,6 +40,7 @@ proxy-groups:
   - AUTO
   - 🇳🇴 NO 01 - wangyu
   - 🇳🇴 NO 02 - wangyu
+  - 🇳🇴 NO 03 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -40,5 +48,6 @@ proxy-groups:
   proxies:
   - 🇳🇴 NO 01 - wangyu
   - 🇳🇴 NO 02 - wangyu
+  - 🇳🇴 NO 03 - wangyu
 rules:
 - MATCH,PROXIES
