@@ -14,11 +14,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇧🇩 BD 02 - wangyu
   type: vmess
-  server: 155.117.215.15
-  port: 11371
+  server: 155.117.215.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -36,22 +36,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 155.117.215.15
 - name: 🇧🇩 BD 04 - wangyu
   type: vmess
-  server: 155.117.215.15
-  port: 11371
+  server: 155.117.215.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 155.117.215.15
+  servername: ''
 - name: 🇧🇩 BD 05 - wangyu
   type: vmess
-  server: 155.117.215.15
-  port: 11371
+  server: 155.117.215.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -61,8 +61,8 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 06 - wangyu
   type: vmess
-  server: 155.117.215.15
-  port: 11371
+  server: 155.117.215.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -72,8 +72,8 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 07 - wangyu
   type: vmess
-  server: 155.117.215.8
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -93,20 +93,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇧🇩 BD 09 - wangyu
-  type: vmess
-  server: 155.117.215.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 155.117.215.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇧🇩 BD 10 - wangyu
   type: vmess
-  server: 155.117.215.8
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -126,20 +122,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇧🇩 BD 12 - wangyu
-  type: ss
-  server: 155.117.215.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇩 BD 13 - wangyu
-  type: ss
-  server: 155.117.215.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇩 BD 14 - wangyu
   type: vmess
   server: 155.117.215.15
   port: 11371
@@ -150,7 +132,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇩 BD 15 - wangyu
+- name: 🇧🇩 BD 13 - wangyu
   type: vmess
   server: 155.117.215.8
   port: 1270
@@ -161,6 +143,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇧🇩 BD 14 - wangyu
+  type: ss
+  server: 155.117.215.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -180,7 +169,6 @@ proxy-groups:
   - 🇧🇩 BD 12 - wangyu
   - 🇧🇩 BD 13 - wangyu
   - 🇧🇩 BD 14 - wangyu
-  - 🇧🇩 BD 15 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -200,6 +188,5 @@ proxy-groups:
   - 🇧🇩 BD 12 - wangyu
   - 🇧🇩 BD 13 - wangyu
   - 🇧🇩 BD 14 - wangyu
-  - 🇧🇩 BD 15 - wangyu
 rules:
 - MATCH,PROXIES

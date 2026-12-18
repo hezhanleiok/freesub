@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇪 IE 01 - wangyu
+  type: ss
+  server: 151.245.149.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇪 IE 02 - wangyu
   type: vmess
   server: 151.245.149.15
   port: 11371
@@ -15,27 +22,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.245.149.15
-- name: 🇮🇪 IE 02 - wangyu
-  type: ss
-  server: 168.63.59.158
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: EBR89GTXOv0eyVUx
-  udp: true
-- name: 🇮🇪 IE 03 - wangyu
-  type: ss
-  server: 151.245.149.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇪 IE 04 - wangyu
-  type: ss
-  server: 168.63.59.158
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: EBR89GTXOv0eyVUx
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -43,8 +29,6 @@ proxy-groups:
   - AUTO
   - 🇮🇪 IE 01 - wangyu
   - 🇮🇪 IE 02 - wangyu
-  - 🇮🇪 IE 03 - wangyu
-  - 🇮🇪 IE 04 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -52,7 +36,5 @@ proxy-groups:
   proxies:
   - 🇮🇪 IE 01 - wangyu
   - 🇮🇪 IE 02 - wangyu
-  - 🇮🇪 IE 03 - wangyu
-  - 🇮🇪 IE 04 - wangyu
 rules:
 - MATCH,PROXIES
