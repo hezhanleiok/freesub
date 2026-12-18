@@ -11,17 +11,26 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇰🇭 KH 02 - wangyu
+  type: ss
+  server: 164.37.216.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇰🇭 KH 01 - wangyu
+  - 🇰🇭 KH 02 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇰🇭 KH 01 - wangyu
+  - 🇰🇭 KH 02 - wangyu
 rules:
 - MATCH,PROXIES
