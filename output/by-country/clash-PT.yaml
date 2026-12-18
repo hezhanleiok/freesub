@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇵🇹 PT 02 - wangyu
   type: vmess
   server: 185.222.203.6
@@ -25,19 +25,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇵🇹 PT 03 - wangyu
-  type: vmess
-  server: 185.222.203.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.222.203.8
-- name: 🇵🇹 PT 04 - wangyu
   type: ss
   server: 185.231.233.146
   port: 19999
@@ -52,7 +41,6 @@ proxy-groups:
   - 🇵🇹 PT 01 - wangyu
   - 🇵🇹 PT 02 - wangyu
   - 🇵🇹 PT 03 - wangyu
-  - 🇵🇹 PT 04 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -61,6 +49,5 @@ proxy-groups:
   - 🇵🇹 PT 01 - wangyu
   - 🇵🇹 PT 02 - wangyu
   - 🇵🇹 PT 03 - wangyu
-  - 🇵🇹 PT 04 - wangyu
 rules:
 - MATCH,PROXIES

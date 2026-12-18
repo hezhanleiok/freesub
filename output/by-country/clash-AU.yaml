@@ -25,28 +25,24 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 158.173.18.208
 - name: 🇦🇺 澳大利亚 (Australia) 03 - wangyu
-  type: vmess
-  server: 158.173.18.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 158.173.18.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 04 - wangyu
   type: ss
-  server: 158.173.18.9
+  server: 158.173.18.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇺 澳大利亚 (Australia) 05 - wangyu
   type: ss
-  server: 158.173.18.209
+  server: 158.173.18.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -61,14 +57,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.173.18.208
-- name: 🇦🇺 澳大利亚 (Australia) 07 - wangyu
-  type: ss
-  server: 158.173.18.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -80,7 +69,6 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 04 - wangyu
   - 🇦🇺 澳大利亚 (Australia) 05 - wangyu
   - 🇦🇺 澳大利亚 (Australia) 06 - wangyu
-  - 🇦🇺 澳大利亚 (Australia) 07 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -92,6 +80,5 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 04 - wangyu
   - 🇦🇺 澳大利亚 (Australia) 05 - wangyu
   - 🇦🇺 澳大利亚 (Australia) 06 - wangyu
-  - 🇦🇺 澳大利亚 (Australia) 07 - wangyu
 rules:
 - MATCH,PROXIES
