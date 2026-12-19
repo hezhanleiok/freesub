@@ -24,14 +24,7 @@ proxies:
   reality-opts:
     public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇻🇳 VN 03 (家宽) - wangyu
-  type: ss
-  server: 171.244.3.121
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,7 +32,6 @@ proxy-groups:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - wangyu
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - wangyu
-  - 🇻🇳 VN 03 (家宽) - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -47,6 +39,5 @@ proxy-groups:
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - wangyu
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - wangyu
-  - 🇻🇳 VN 03 (家宽) - wangyu
 rules:
 - MATCH,PROXIES
