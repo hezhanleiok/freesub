@@ -5,9 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - wangyu
+  type: ss
+  server: 168.222.66.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 02 - wangyu
   type: vmess
-  server: 168.222.66.15
-  port: 11371
+  server: 168.222.66.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -15,10 +22,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇷 土耳其 (Turkey) 02 - wangyu
+- name: 🇹🇷 土耳其 (Turkey) 03 - wangyu
   type: vmess
-  server: 168.222.66.17
-  port: 1270
+  server: 168.222.66.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -33,6 +40,7 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - wangyu
   - 🇹🇷 土耳其 (Turkey) 02 - wangyu
+  - 🇹🇷 土耳其 (Turkey) 03 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -40,5 +48,6 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - wangyu
   - 🇹🇷 土耳其 (Turkey) 02 - wangyu
+  - 🇹🇷 土耳其 (Turkey) 03 - wangyu
 rules:
 - MATCH,PROXIES

@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇿 NZ 01 - wangyu
+  type: ss
+  server: 151.241.36.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇿 NZ 02 - wangyu
   type: vmess
   server: 62.93.164.113
   port: 1270
@@ -15,39 +22,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇳🇿 NZ 02 - wangyu
-  type: vmess
-  server: 151.241.36.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.241.36.15
-- name: 🇳🇿 NZ 03 - wangyu
-  type: vmess
-  server: 151.241.36.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇿 NZ 04 - wangyu
-  type: vmess
-  server: 151.241.36.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.241.36.15
 proxy-groups:
 - name: PROXIES
   type: select
@@ -55,8 +29,6 @@ proxy-groups:
   - AUTO
   - 🇳🇿 NZ 01 - wangyu
   - 🇳🇿 NZ 02 - wangyu
-  - 🇳🇿 NZ 03 - wangyu
-  - 🇳🇿 NZ 04 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -64,7 +36,5 @@ proxy-groups:
   proxies:
   - 🇳🇿 NZ 01 - wangyu
   - 🇳🇿 NZ 02 - wangyu
-  - 🇳🇿 NZ 03 - wangyu
-  - 🇳🇿 NZ 04 - wangyu
 rules:
 - MATCH,PROXIES

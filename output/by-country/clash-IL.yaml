@@ -5,56 +5,30 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇱 IL 01 - wangyu
-  type: vmess
-  server: 79.176.255.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 79.176.255.15
-- name: 🇮🇱 IL 02 - wangyu
   type: ss
   server: 79.176.255.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇮🇱 IL 02 - wangyu
+  type: vmess
+  server: 79.176.255.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 79.176.255.15
 - name: 🇮🇱 IL 03 - wangyu
-  type: vmess
-  server: 79.176.255.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 79.176.255.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 79.176.255.15
-- name: 🇮🇱 IL 04 - wangyu
-  type: vmess
-  server: 79.176.255.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇱 IL 05 - wangyu
-  type: vmess
-  server: 79.176.255.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 79.176.255.15
 proxy-groups:
 - name: PROXIES
   type: select
@@ -63,8 +37,6 @@ proxy-groups:
   - 🇮🇱 IL 01 - wangyu
   - 🇮🇱 IL 02 - wangyu
   - 🇮🇱 IL 03 - wangyu
-  - 🇮🇱 IL 04 - wangyu
-  - 🇮🇱 IL 05 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -73,7 +45,5 @@ proxy-groups:
   - 🇮🇱 IL 01 - wangyu
   - 🇮🇱 IL 02 - wangyu
   - 🇮🇱 IL 03 - wangyu
-  - 🇮🇱 IL 04 - wangyu
-  - 🇮🇱 IL 05 - wangyu
 rules:
 - MATCH,PROXIES

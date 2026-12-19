@@ -18,6 +18,17 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
   udp: true
+- name: 🇿🇦 ZA 03 - wangyu
+  type: vmess
+  server: 217.217.207.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -25,6 +36,7 @@ proxy-groups:
   - AUTO
   - 🇿🇦 ZA 01 - wangyu
   - 🇿🇦 ZA 02 - wangyu
+  - 🇿🇦 ZA 03 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -32,5 +44,6 @@ proxy-groups:
   proxies:
   - 🇿🇦 ZA 01 - wangyu
   - 🇿🇦 ZA 02 - wangyu
+  - 🇿🇦 ZA 03 - wangyu
 rules:
 - MATCH,PROXIES

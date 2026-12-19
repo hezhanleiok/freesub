@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 CZ 01 - wangyu
-  type: vmess
-  server: 91.146.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 152.233.16.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 91.146.124.8
 - name: 🇨🇿 CZ 02 - wangyu
   type: vmess
   server: 91.146.124.8
@@ -25,25 +21,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 91.146.124.8
+  servername: ''
 - name: 🇨🇿 CZ 03 - wangyu
   type: ss
-  server: 152.233.16.130
+  server: 91.146.124.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇿 CZ 04 - wangyu
-  type: vmess
-  server: 91.146.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -52,7 +37,6 @@ proxy-groups:
   - 🇨🇿 CZ 01 - wangyu
   - 🇨🇿 CZ 02 - wangyu
   - 🇨🇿 CZ 03 - wangyu
-  - 🇨🇿 CZ 04 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -61,6 +45,5 @@ proxy-groups:
   - 🇨🇿 CZ 01 - wangyu
   - 🇨🇿 CZ 02 - wangyu
   - 🇨🇿 CZ 03 - wangyu
-  - 🇨🇿 CZ 04 - wangyu
 rules:
 - MATCH,PROXIES
