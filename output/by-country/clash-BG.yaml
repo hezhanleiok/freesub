@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 82.22.99.15
 - name: 🇧🇬 BG 02 - wangyu
   type: ss
   server: 82.22.99.9
@@ -33,6 +33,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇧🇬 BG 04 - wangyu
+  type: vmess
+  server: 82.22.99.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -41,6 +52,7 @@ proxy-groups:
   - 🇧🇬 BG 01 - wangyu
   - 🇧🇬 BG 02 - wangyu
   - 🇧🇬 BG 03 - wangyu
+  - 🇧🇬 BG 04 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -49,5 +61,6 @@ proxy-groups:
   - 🇧🇬 BG 01 - wangyu
   - 🇧🇬 BG 02 - wangyu
   - 🇧🇬 BG 03 - wangyu
+  - 🇧🇬 BG 04 - wangyu
 rules:
 - MATCH,PROXIES

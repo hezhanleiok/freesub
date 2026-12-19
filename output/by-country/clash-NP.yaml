@@ -6,19 +6,8 @@ log-level: info
 proxies:
 - name: 🇳🇵 NP 01 - wangyu
   type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇵 NP 02 - wangyu
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -26,7 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇳🇵 NP 03 - wangyu
+- name: 🇳🇵 NP 02 - wangyu
   type: vmess
   server: 147.136.86.8
   port: 1270
@@ -36,7 +25,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
+- name: 🇳🇵 NP 03 - wangyu
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 04 - wangyu
   type: vmess
   server: 147.136.86.6
@@ -50,15 +50,15 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 05 - wangyu
   type: vmess
-  server: 147.136.86.8
-  port: 1270
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 06 - wangyu
   type: vmess
   server: 147.136.86.6
@@ -69,11 +69,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 07 - wangyu
   type: vmess
-  server: 147.136.86.8
-  port: 1270
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -91,18 +91,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 09 - wangyu
   type: vmess
-  server: 147.136.86.6
-  port: 11371
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇳🇵 NP 10 - wangyu
   type: vmess
   server: 147.136.86.6
@@ -135,29 +135,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 13 - wangyu
-  type: vmess
-  server: 147.136.86.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 14 - wangyu
-  type: vmess
-  server: 147.136.86.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -175,8 +153,6 @@ proxy-groups:
   - 🇳🇵 NP 10 - wangyu
   - 🇳🇵 NP 11 - wangyu
   - 🇳🇵 NP 12 - wangyu
-  - 🇳🇵 NP 13 - wangyu
-  - 🇳🇵 NP 14 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -194,7 +170,5 @@ proxy-groups:
   - 🇳🇵 NP 10 - wangyu
   - 🇳🇵 NP 11 - wangyu
   - 🇳🇵 NP 12 - wangyu
-  - 🇳🇵 NP 13 - wangyu
-  - 🇳🇵 NP 14 - wangyu
 rules:
 - MATCH,PROXIES
