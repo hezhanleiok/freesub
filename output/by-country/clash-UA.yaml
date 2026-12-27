@@ -13,22 +13,33 @@ proxies:
   udp: true
 - name: 🇺🇦 UA 02 - wangyu
   type: ss
-  server: 178.93.231.18
+  server: 178.93.231.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇺🇦 UA 03 - wangyu
   type: vmess
-  server: 178.94.237.6
-  port: 11371
+  server: 178.93.231.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.94.237.6
+  servername: 178.93.231.8
+- name: 🇺🇦 UA 04 - wangyu
+  type: vmess
+  server: 178.94.237.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.94.237.8
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +48,7 @@ proxy-groups:
   - 🇺🇦 UA 01 - wangyu
   - 🇺🇦 UA 02 - wangyu
   - 🇺🇦 UA 03 - wangyu
+  - 🇺🇦 UA 04 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -45,5 +57,6 @@ proxy-groups:
   - 🇺🇦 UA 01 - wangyu
   - 🇺🇦 UA 02 - wangyu
   - 🇺🇦 UA 03 - wangyu
+  - 🇺🇦 UA 04 - wangyu
 rules:
 - MATCH,PROXIES
