@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇿🇦 ZA 01 - wangyu
+  type: ss
+  server: 102.37.156.224
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  udp: true
+- name: 🇿🇦 ZA 02 - wangyu
   type: vmess
   server: 217.217.207.17
   port: 1270
@@ -15,13 +22,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 217.217.207.17
-- name: 🇿🇦 ZA 02 - wangyu
-  type: ss
-  server: 217.217.207.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇿🇦 ZA 03 - wangyu
   type: vmess
   server: 217.217.207.15
@@ -46,17 +46,10 @@ proxies:
   servername: 217.217.207.8
 - name: 🇿🇦 ZA 05 - wangyu
   type: ss
-  server: 20.164.213.197
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 0E3F5hVW1uUfNEVu
-  udp: true
-- name: 🇿🇦 ZA 06 - wangyu
-  type: ss
-  server: 102.37.156.224
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
+  server: 217.217.207.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -68,7 +61,6 @@ proxy-groups:
   - 🇿🇦 ZA 03 - wangyu
   - 🇿🇦 ZA 04 - wangyu
   - 🇿🇦 ZA 05 - wangyu
-  - 🇿🇦 ZA 06 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -79,6 +71,5 @@ proxy-groups:
   - 🇿🇦 ZA 03 - wangyu
   - 🇿🇦 ZA 04 - wangyu
   - 🇿🇦 ZA 05 - wangyu
-  - 🇿🇦 ZA 06 - wangyu
 rules:
 - MATCH,PROXIES

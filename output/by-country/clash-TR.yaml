@@ -16,14 +16,12 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 02 - wangyu
-  type: vless
-  server: bg.puflino.com
-  port: 443
-  uuid: a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9
+  type: ss
+  server: 168.222.66.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: bg.guildharbor.net
 - name: 🇹🇷 土耳其 (Turkey) 03 - wangyu
   type: vmess
   server: 168.222.66.17
@@ -36,47 +34,12 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 04 - wangyu
-  type: vless
-  server: 104.17.148.22
-  port: 8443
-  uuid: 06f8e342-d637-490e-9cb4-f47e2a53563e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: tr63.msi-tech.ir
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: tr63.msi-tech.ir
-- name: 🇹🇷 土耳其 (Turkey) 05 - wangyu
   type: ss
   server: 168.222.66.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇹🇷 土耳其 (Turkey) 06 - wangyu
-  type: ss
-  server: 168.222.66.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇷 土耳其 (Turkey) 07 - wangyu
-  type: vless
-  server: 104.17.148.22
-  port: 8443
-  uuid: 06f8e342-d637-490e-9cb4-f47e2a53563e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: tr63.msi-tech.ir
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: tr63.msi-tech.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -86,9 +49,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - wangyu
   - 🇹🇷 土耳其 (Turkey) 03 - wangyu
   - 🇹🇷 土耳其 (Turkey) 04 - wangyu
-  - 🇹🇷 土耳其 (Turkey) 05 - wangyu
-  - 🇹🇷 土耳其 (Turkey) 06 - wangyu
-  - 🇹🇷 土耳其 (Turkey) 07 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -98,8 +58,5 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - wangyu
   - 🇹🇷 土耳其 (Turkey) 03 - wangyu
   - 🇹🇷 土耳其 (Turkey) 04 - wangyu
-  - 🇹🇷 土耳其 (Turkey) 05 - wangyu
-  - 🇹🇷 土耳其 (Turkey) 06 - wangyu
-  - 🇹🇷 土耳其 (Turkey) 07 - wangyu
 rules:
 - MATCH,PROXIES

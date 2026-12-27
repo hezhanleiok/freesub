@@ -6,6 +6,21 @@ log-level: info
 proxies:
 - name: 🇰🇿 KZ 01 - wangyu
   type: vmess
+  server: 38.107.234.57
+  port: 80
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: ''
+- name: 🇰🇿 KZ 02 - wangyu
+  type: vmess
   server: 89.44.193.52
   port: 443
   uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
@@ -18,21 +33,6 @@ proxies:
   network: ws
   ws-opts:
     path: /7788/secret
-    headers:
-      Host: ''
-- name: 🇰🇿 KZ 02 - wangyu
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vmess/
     headers:
       Host: ''
 - name: 🇰🇿 KZ 03 - wangyu

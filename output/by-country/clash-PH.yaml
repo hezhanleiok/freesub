@@ -5,12 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇭 PH 01 - wangyu
-  type: ss
-  server: 217.119.143.20
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇵🇭 PH 02 - wangyu
   type: vmess
   server: 217.119.143.8
@@ -21,11 +25,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 03 - wangyu
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.17
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -46,7 +50,7 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 05 - wangyu
   type: vmess
-  server: 217.119.143.17
+  server: 217.119.143.8
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -54,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 06 - wangyu
   type: vmess
   server: 217.119.143.10
@@ -68,7 +72,7 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 07 - wangyu
   type: vmess
-  server: 217.119.143.8
+  server: 217.119.143.17
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -87,15 +91,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 09 - wangyu
-  type: ss
-  server: 217.119.143.11
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇭 PH 10 - wangyu
   type: vmess
   server: 217.119.143.10
   port: 1270
@@ -120,7 +117,6 @@ proxy-groups:
   - 🇵🇭 PH 07 - wangyu
   - 🇵🇭 PH 08 - wangyu
   - 🇵🇭 PH 09 - wangyu
-  - 🇵🇭 PH 10 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -135,6 +131,5 @@ proxy-groups:
   - 🇵🇭 PH 07 - wangyu
   - 🇵🇭 PH 08 - wangyu
   - 🇵🇭 PH 09 - wangyu
-  - 🇵🇭 PH 10 - wangyu
 rules:
 - MATCH,PROXIES

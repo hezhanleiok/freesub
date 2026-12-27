@@ -28,7 +28,7 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 03 - wangyu
   type: vmess
-  server: 155.117.215.8
+  server: 155.117.215.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -36,21 +36,17 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 155.117.215.17
 - name: 🇧🇩 BD 04 - wangyu
-  type: vmess
-  server: 155.117.215.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 155.117.215.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇧🇩 BD 05 - wangyu
   type: vmess
-  server: 155.117.215.17
+  server: 155.117.215.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -61,7 +57,7 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 06 - wangyu
   type: vmess
-  server: 155.117.215.17
+  server: 155.117.215.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -69,19 +65,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇧🇩 BD 07 - wangyu
-  type: vmess
-  server: 155.117.215.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 155.117.215.17
-- name: 🇧🇩 BD 08 - wangyu
   type: vmess
   server: 155.117.215.15
   port: 11371
@@ -91,10 +76,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇧🇩 BD 08 - wangyu
+  type: vmess
+  server: 155.117.215.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
 - name: 🇧🇩 BD 09 - wangyu
   type: vmess
-  server: 155.117.215.8
+  server: 155.117.215.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -105,8 +101,8 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 10 - wangyu
   type: vmess
-  server: 155.117.215.15
-  port: 11371
+  server: 155.117.215.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -136,6 +132,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇧🇩 BD 13 - wangyu
+  type: vmess
+  server: 155.117.215.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -153,6 +160,7 @@ proxy-groups:
   - 🇧🇩 BD 10 - wangyu
   - 🇧🇩 BD 11 - wangyu
   - 🇧🇩 BD 12 - wangyu
+  - 🇧🇩 BD 13 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -170,5 +178,6 @@ proxy-groups:
   - 🇧🇩 BD 10 - wangyu
   - 🇧🇩 BD 11 - wangyu
   - 🇧🇩 BD 12 - wangyu
+  - 🇧🇩 BD 13 - wangyu
 rules:
 - MATCH,PROXIES
