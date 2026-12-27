@@ -27,13 +27,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇱🇺 LU 03 - wangyu
-  type: ss
-  server: 158.173.198.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇱🇺 LU 04 - wangyu
   type: vmess
   server: 158.173.198.17
   port: 1270
@@ -44,17 +37,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇱🇺 LU 05 - wangyu
-  type: vmess
-  server: 158.173.198.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇱🇺 LU 04 - wangyu
+  type: ss
+  server: 158.173.198.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.173.198.6
 proxy-groups:
 - name: PROXIES
   type: select
@@ -64,7 +53,6 @@ proxy-groups:
   - 🇱🇺 LU 02 - wangyu
   - 🇱🇺 LU 03 - wangyu
   - 🇱🇺 LU 04 - wangyu
-  - 🇱🇺 LU 05 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -74,6 +62,5 @@ proxy-groups:
   - 🇱🇺 LU 02 - wangyu
   - 🇱🇺 LU 03 - wangyu
   - 🇱🇺 LU 04 - wangyu
-  - 🇱🇺 LU 05 - wangyu
 rules:
 - MATCH,PROXIES

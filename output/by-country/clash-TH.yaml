@@ -5,30 +5,23 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 TH 01 - wangyu
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇹🇭 TH 02 - wangyu
-  type: vless
-  server: 119.59.98.52
-  port: 443
-  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+  type: vmess
+  server: 82.110.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
+  servername: ''
+- name: 🇹🇭 TH 02 - wangyu
+  type: ss
+  server: 82.110.49.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇹🇭 TH 03 - wangyu
   type: vmess
   server: 82.110.49.17
@@ -41,19 +34,109 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇭 TH 04 - wangyu
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 05 - wangyu
+  type: vless
+  server: 119.59.98.52
+  port: 443
+  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇹🇭 TH 06 - wangyu
+  type: vless
+  server: 119.59.98.52
+  port: 443
+  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇹🇭 TH 07 - wangyu
   type: vless
   server: aisplay.ais.co.th
   port: 80
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /put
+    path: /hag
     headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 TH 05 - wangyu
+      Host: dqui7e5fwurxg.cloudfront.net
+- name: 🇹🇭 TH 08 - wangyu
+  type: vmess
+  server: 82.110.49.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.110.49.6
+- name: 🇹🇭 TH 09 - wangyu
+  type: vmess
+  server: 82.110.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 10 - wangyu
+  type: vmess
+  server: 82.110.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 11 - wangyu
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇭 TH 12 - wangyu
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇭 TH 13 - wangyu
   type: vmess
   server: 82.110.49.6
   port: 11371
@@ -64,7 +147,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 06 - wangyu
+- name: 🇹🇭 TH 14 - wangyu
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -77,17 +160,19 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 TH 07 - wangyu
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇹🇭 TH 15 - wangyu
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -100,6 +185,14 @@ proxy-groups:
   - 🇹🇭 TH 05 - wangyu
   - 🇹🇭 TH 06 - wangyu
   - 🇹🇭 TH 07 - wangyu
+  - 🇹🇭 TH 08 - wangyu
+  - 🇹🇭 TH 09 - wangyu
+  - 🇹🇭 TH 10 - wangyu
+  - 🇹🇭 TH 11 - wangyu
+  - 🇹🇭 TH 12 - wangyu
+  - 🇹🇭 TH 13 - wangyu
+  - 🇹🇭 TH 14 - wangyu
+  - 🇹🇭 TH 15 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -112,5 +205,13 @@ proxy-groups:
   - 🇹🇭 TH 05 - wangyu
   - 🇹🇭 TH 06 - wangyu
   - 🇹🇭 TH 07 - wangyu
+  - 🇹🇭 TH 08 - wangyu
+  - 🇹🇭 TH 09 - wangyu
+  - 🇹🇭 TH 10 - wangyu
+  - 🇹🇭 TH 11 - wangyu
+  - 🇹🇭 TH 12 - wangyu
+  - 🇹🇭 TH 13 - wangyu
+  - 🇹🇭 TH 14 - wangyu
+  - 🇹🇭 TH 15 - wangyu
 rules:
 - MATCH,PROXIES

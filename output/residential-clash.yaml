@@ -4,22 +4,21 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01 (家宽) - wangyu
-  type: vmess
-  server: 126.25.69.241
-  port: 2082
-  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
-  alterId: 0
-  cipher: auto
+- name: 🇻🇳 VN 01 (家宽) - wangyu
+  type: ss
+  server: 171.244.3.5
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
-    headers:
-      Host: www.bing.com
-- name: 🇺🇸 美国 (United States) 02 (家宽) - wangyu
+- name: 🇱🇺 LU 02 (家宽) - wangyu
+  type: ss
+  server: 92.223.88.176
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 03 (家宽) - wangyu
   type: vless
   server: 2.27.243.120
   port: 443
@@ -33,14 +32,16 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01 (家宽) - wangyu
-  - 🇺🇸 美国 (United States) 02 (家宽) - wangyu
+  - 🇻🇳 VN 01 (家宽) - wangyu
+  - 🇱🇺 LU 02 (家宽) - wangyu
+  - 🇺🇸 美国 (United States) 03 (家宽) - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01 (家宽) - wangyu
-  - 🇺🇸 美国 (United States) 02 (家宽) - wangyu
+  - 🇻🇳 VN 01 (家宽) - wangyu
+  - 🇱🇺 LU 02 (家宽) - wangyu
+  - 🇺🇸 美国 (United States) 03 (家宽) - wangyu
 rules:
 - MATCH,PROXIES
