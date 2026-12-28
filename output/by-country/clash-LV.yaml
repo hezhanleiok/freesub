@@ -5,6 +5,24 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - wangyu
+  type: ss
+  server: 188.130.154.46
+  port: 7341
+  cipher: chacha20-ietf-poly1305
+  password: lDN3-HvU52AWpjQj0Di21PUQO2CA5C2_
+  udp: true
+- name: 🇱🇻 LV 02 - wangyu
+  type: vmess
+  server: 87.82.206.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.8
+- name: 🇱🇻 LV 03 - wangyu
   type: vmess
   server: 87.82.206.17
   port: 1270
@@ -15,28 +33,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇱🇻 LV 02 - wangyu
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇻 LV 03 - wangyu
-  type: vmess
-  server: 87.82.206.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.6
 proxy-groups:
 - name: PROXIES
   type: select

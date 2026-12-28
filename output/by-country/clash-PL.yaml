@@ -5,26 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - wangyu
-  type: ss
+  type: vmess
   server: 84.20.4.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇱 PL 02 - wangyu
-  type: vmess
-  server: 178.95.224.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇱 PL 03 - wangyu
-  type: vmess
-  server: 178.95.224.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -32,26 +14,32 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.95.224.8
-- name: 🇵🇱 PL 04 - wangyu
+  servername: ''
+- name: 🇵🇱 PL 02 - wangyu
   type: ss
   server: 178.95.224.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇵🇱 PL 05 - wangyu
-  type: vless
-  server: 109.66.98.170
-  port: 443
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+- name: 🇵🇱 PL 03 - wangyu
+  type: vmess
+  server: 178.95.224.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
-  servername: 6bab49t.pl4.fernpath.top
-  client-fingerprint: firefox
+  servername: 178.95.224.15
+- name: 🇵🇱 PL 04 - wangyu
+  type: ss
+  server: 84.20.4.84
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -61,7 +49,6 @@ proxy-groups:
   - 🇵🇱 PL 02 - wangyu
   - 🇵🇱 PL 03 - wangyu
   - 🇵🇱 PL 04 - wangyu
-  - 🇵🇱 PL 05 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -71,6 +58,5 @@ proxy-groups:
   - 🇵🇱 PL 02 - wangyu
   - 🇵🇱 PL 03 - wangyu
   - 🇵🇱 PL 04 - wangyu
-  - 🇵🇱 PL 05 - wangyu
 rules:
 - MATCH,PROXIES
