@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - wangyu
-  type: ss
-  server: 2.56.179.86
-  port: 1080
-  cipher: chacha20-ietf-poly1305
-  password: UtWhjh720Kl0Lsi5C8Y6qa65WZI5I4sW
-  udp: true
-- name: 🇫🇮 FI 02 - wangyu
   type: vmess
   server: 107.149.35.6
   port: 11371
@@ -22,7 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇮 FI 03 - wangyu
+- name: 🇫🇮 FI 02 - wangyu
   type: ss
   server: 213.176.92.148
   port: 40647
@@ -36,7 +29,6 @@ proxy-groups:
   - AUTO
   - 🇫🇮 FI 01 - wangyu
   - 🇫🇮 FI 02 - wangyu
-  - 🇫🇮 FI 03 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -44,6 +36,5 @@ proxy-groups:
   proxies:
   - 🇫🇮 FI 01 - wangyu
   - 🇫🇮 FI 02 - wangyu
-  - 🇫🇮 FI 03 - wangyu
 rules:
 - MATCH,PROXIES

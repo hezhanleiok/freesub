@@ -4,7 +4,22 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01 (家宽) - wangyu
+- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - wangyu
+  type: vmess
+  server: 103.225.22.54
+  port: 56780
+  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
+    headers:
+      Host: www.bing.com
+- name: 🇯🇵 日本 (Japan) 02 (家宽) - wangyu
   type: vmess
   server: 126.25.69.241
   port: 2082
@@ -19,7 +34,7 @@ proxies:
     path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
     headers:
       Host: ''
-- name: 🇺🇸 美国 (United States) 02 (家宽) - wangyu
+- name: 🇺🇸 美国 (United States) 03 (家宽) - wangyu
   type: vless
   server: 2.27.243.120
   port: 443
@@ -28,14 +43,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
-- name: 🇻🇳 VN 03 (家宽) - wangyu
-  type: ss
-  server: 171.244.3.5
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - wangyu
+  type: vless
+  server: 202.85.53.7
+  port: 48826
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
   udp: true
-- name: 🇱🇺 LU 04 (家宽) - wangyu
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: 202.85.53.7
+- name: 🇱🇺 LU 05 (家宽) - wangyu
   type: ss
   server: 92.223.88.176
   port: 19999
@@ -47,18 +68,20 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01 (家宽) - wangyu
-  - 🇺🇸 美国 (United States) 02 (家宽) - wangyu
-  - 🇻🇳 VN 03 (家宽) - wangyu
-  - 🇱🇺 LU 04 (家宽) - wangyu
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - wangyu
+  - 🇯🇵 日本 (Japan) 02 (家宽) - wangyu
+  - 🇺🇸 美国 (United States) 03 (家宽) - wangyu
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - wangyu
+  - 🇱🇺 LU 05 (家宽) - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01 (家宽) - wangyu
-  - 🇺🇸 美国 (United States) 02 (家宽) - wangyu
-  - 🇻🇳 VN 03 (家宽) - wangyu
-  - 🇱🇺 LU 04 (家宽) - wangyu
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - wangyu
+  - 🇯🇵 日本 (Japan) 02 (家宽) - wangyu
+  - 🇺🇸 美国 (United States) 03 (家宽) - wangyu
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - wangyu
+  - 🇱🇺 LU 05 (家宽) - wangyu
 rules:
 - MATCH,PROXIES
