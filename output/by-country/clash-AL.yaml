@@ -1,0 +1,33 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇦🇱 AL 01 - xiaohe
+  server: 82.41.188.205
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3bdb9b1b-7d0f-4ec0-a9b5-e141ea66ce2d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 7hfcirs6-nnlG8lUlMjxMjAkDYYqcTQ68QtZXFy6SWI
+    short-id: 8a554f2a5bffb13f
+  servername: 11a3aet.al1.safetunn.shop
+  client-fingerprint: firefox
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇦🇱 AL 01 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇦🇱 AL 01 - xiaohe
+rules:
+- MATCH,PROXIES

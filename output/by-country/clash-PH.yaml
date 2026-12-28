@@ -5,24 +5,88 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇭 菲律宾 (Philippines) 01 - xiaohe
-  server: op.bcv1.com
-  port: 11000
+  server: 217.119.143.11
+  port: 19999
   udp: true
-  type: trojan
-  password: 38208e6f-9957-403d-a363-ab64e9664262
-  sni: www.biliimg.com
-  skip-cert-verify: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇭 菲律宾 (Philippines) 02 - xiaohe
+  server: 217.119.143.20
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇭 菲律宾 (Philippines) 03 - xiaohe
+  server: 217.119.143.18
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇵🇭 菲律宾 (Philippines) 04 - xiaohe
+  server: 217.119.143.17
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇭 菲律宾 (Philippines) 05 - xiaohe
+  server: 217.119.143.10
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇭 菲律宾 (Philippines) 06 - xiaohe
+  server: 217.119.143.9
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇵🇭 菲律宾 (Philippines) 01 - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 02 - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 03 - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 04 - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 05 - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇵🇭 菲律宾 (Philippines) 01 - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 02 - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 03 - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 04 - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 05 - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 06 - xiaohe
 rules:
 - MATCH,PROXIES

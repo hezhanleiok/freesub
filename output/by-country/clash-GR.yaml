@@ -17,17 +17,73 @@ proxies:
     short-id: 94acb54627612d43
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇬🇷 希腊 (Greece) 02 - xiaohe
+  server: 82.47.179.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇬🇷 希腊 (Greece) 03 - xiaohe
+  server: 82.47.179.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇬🇷 希腊 (Greece) 04 - xiaohe
+  server: 82.47.179.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇬🇷 希腊 (Greece) 05 - xiaohe
+  server: 82.47.179.25
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇬🇷 希腊 (Greece) 01 - xiaohe
+  - 🇬🇷 希腊 (Greece) 02 - xiaohe
+  - 🇬🇷 希腊 (Greece) 03 - xiaohe
+  - 🇬🇷 希腊 (Greece) 04 - xiaohe
+  - 🇬🇷 希腊 (Greece) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇬🇷 希腊 (Greece) 01 - xiaohe
+  - 🇬🇷 希腊 (Greece) 02 - xiaohe
+  - 🇬🇷 希腊 (Greece) 03 - xiaohe
+  - 🇬🇷 希腊 (Greece) 04 - xiaohe
+  - 🇬🇷 希腊 (Greece) 05 - xiaohe
 rules:
 - MATCH,PROXIES

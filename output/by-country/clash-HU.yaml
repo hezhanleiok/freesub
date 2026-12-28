@@ -1,0 +1,87 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇭🇺 匈牙利 (Hungary) 01 - xiaohe
+  server: 87.229.35.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ''
+- name: 🇭🇺 匈牙利 (Hungary) 02 - xiaohe
+  server: 212.11.29.35
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇺 匈牙利 (Hungary) 03 - xiaohe
+  server: 87.229.35.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇺 匈牙利 (Hungary) 04 - xiaohe
+  server: 87.229.35.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇺 匈牙利 (Hungary) 05 - xiaohe
+  server: 87.229.35.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇭🇺 匈牙利 (Hungary) 01 - xiaohe
+  - 🇭🇺 匈牙利 (Hungary) 02 - xiaohe
+  - 🇭🇺 匈牙利 (Hungary) 03 - xiaohe
+  - 🇭🇺 匈牙利 (Hungary) 04 - xiaohe
+  - 🇭🇺 匈牙利 (Hungary) 05 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇭🇺 匈牙利 (Hungary) 01 - xiaohe
+  - 🇭🇺 匈牙利 (Hungary) 02 - xiaohe
+  - 🇭🇺 匈牙利 (Hungary) 03 - xiaohe
+  - 🇭🇺 匈牙利 (Hungary) 04 - xiaohe
+  - 🇭🇺 匈牙利 (Hungary) 05 - xiaohe
+rules:
+- MATCH,PROXIES

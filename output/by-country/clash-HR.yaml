@@ -11,17 +11,104 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇭🇷 克罗地亚 (Croatia) 02 - xiaohe
+  server: 79.127.144.65
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇭🇷 克罗地亚 (Croatia) 03 - xiaohe
+  server: 82.47.142.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇭🇷 克罗地亚 (Croatia) 04 - xiaohe
+  server: 82.47.142.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇭🇷 克罗地亚 (Croatia) 05 - xiaohe
+  server: 82.47.142.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇷 克罗地亚 (Croatia) 06 - xiaohe
+  server: 82.47.142.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇭🇷 克罗地亚 (Croatia) 07 - xiaohe
+  server: 82.47.142.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇷 克罗地亚 (Croatia) 08 - xiaohe
+  server: 82.47.142.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇭🇷 克罗地亚 (Croatia) 01 - xiaohe
+  - 🇭🇷 克罗地亚 (Croatia) 02 - xiaohe
+  - 🇭🇷 克罗地亚 (Croatia) 03 - xiaohe
+  - 🇭🇷 克罗地亚 (Croatia) 04 - xiaohe
+  - 🇭🇷 克罗地亚 (Croatia) 05 - xiaohe
+  - 🇭🇷 克罗地亚 (Croatia) 06 - xiaohe
+  - 🇭🇷 克罗地亚 (Croatia) 07 - xiaohe
+  - 🇭🇷 克罗地亚 (Croatia) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇭🇷 克罗地亚 (Croatia) 01 - xiaohe
+  - 🇭🇷 克罗地亚 (Croatia) 02 - xiaohe
+  - 🇭🇷 克罗地亚 (Croatia) 03 - xiaohe
+  - 🇭🇷 克罗地亚 (Croatia) 04 - xiaohe
+  - 🇭🇷 克罗地亚 (Croatia) 05 - xiaohe
+  - 🇭🇷 克罗地亚 (Croatia) 06 - xiaohe
+  - 🇭🇷 克罗地亚 (Croatia) 07 - xiaohe
+  - 🇭🇷 克罗地亚 (Croatia) 08 - xiaohe
 rules:
 - MATCH,PROXIES

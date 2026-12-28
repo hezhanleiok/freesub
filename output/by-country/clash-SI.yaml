@@ -1,0 +1,35 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇸🇮 斯洛文尼亚 (Slovenia) 01 - xiaohe
+  server: 157.90.163.56
+  port: 443
+  udp: true
+  type: vless
+  uuid: fc66f21f-419c-41ff-8753-2c4c96a29dfd
+  tls: true
+  servername: nam.node-37.ir
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: nam.node-37.ir
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇸🇮 斯洛文尼亚 (Slovenia) 01 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇸🇮 斯洛文尼亚 (Slovenia) 01 - xiaohe
+rules:
+- MATCH,PROXIES
