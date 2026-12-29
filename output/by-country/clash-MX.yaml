@@ -21,62 +21,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.20.8
-- name: 🇲🇽 MX 03 - wangyu
-  type: vmess
-  server: 151.242.20.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.20.15
-- name: 🇲🇽 MX 04 - wangyu
-  type: vmess
-  server: 151.242.20.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.20.26
-- name: 🇲🇽 MX 05 - wangyu
-  type: vmess
-  server: 151.242.20.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.20.24
-- name: 🇲🇽 MX 06 - wangyu
-  type: vmess
-  server: 151.242.20.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇲🇽 MX 07 - wangyu
-  type: vmess
-  server: 151.242.20.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.20.33
 proxy-groups:
 - name: PROXIES
   type: select
@@ -84,11 +29,6 @@ proxy-groups:
   - AUTO
   - 🇲🇽 MX 01 - wangyu
   - 🇲🇽 MX 02 - wangyu
-  - 🇲🇽 MX 03 - wangyu
-  - 🇲🇽 MX 04 - wangyu
-  - 🇲🇽 MX 05 - wangyu
-  - 🇲🇽 MX 06 - wangyu
-  - 🇲🇽 MX 07 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -96,10 +36,5 @@ proxy-groups:
   proxies:
   - 🇲🇽 MX 01 - wangyu
   - 🇲🇽 MX 02 - wangyu
-  - 🇲🇽 MX 03 - wangyu
-  - 🇲🇽 MX 04 - wangyu
-  - 🇲🇽 MX 05 - wangyu
-  - 🇲🇽 MX 06 - wangyu
-  - 🇲🇽 MX 07 - wangyu
 rules:
 - MATCH,PROXIES

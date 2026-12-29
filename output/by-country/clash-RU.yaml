@@ -6,6 +6,20 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - wangyu
   type: vless
+  server: 172.66.157.141
+  port: 2083
+  uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+  network: ws
+  ws-opts:
+    path: /c216a10ece89acba
+    headers:
+      Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+- name: 🇷🇺 俄罗斯 (Russia) 02 - wangyu
+  type: vless
   server: 91.215.42.128
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
@@ -18,16 +32,28 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 02 - wangyu
+- name: 🇷🇺 俄罗斯 (Russia) 03 - wangyu
   type: vless
-  server: 81.163.22.114
+  server: 91.215.42.128
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
-- name: 🇷🇺 俄罗斯 (Russia) 03 - wangyu
+  servername: cdn.dobrotogether.fun
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
+- name: 🇷🇺 俄罗斯 (Russia) 04 - wangyu
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 05 - wangyu
   type: vless
   server: 95.129.236.176
   port: 443
@@ -41,20 +67,6 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.playremote.stream
-- name: 🇷🇺 俄罗斯 (Russia) 04 - wangyu
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 05 - wangyu
-  type: ss
-  server: 136.176.124.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇷🇺 俄罗斯 (Russia) 06 - wangyu
   type: vmess
   server: 136.176.124.8
@@ -65,54 +77,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇷🇺 俄罗斯 (Russia) 07 - wangyu
-  type: vmess
-  server: 136.176.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 136.176.124.8
-- name: 🇷🇺 俄罗斯 (Russia) 08 - wangyu
-  type: vless
-  server: cdn.dobrotogether.fun
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cdn.dobrotogether.fun
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 09 - wangyu
-  type: vmess
-  server: 136.176.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 136.176.124.8
-- name: 🇷🇺 俄罗斯 (Russia) 10 - wangyu
-  type: vmess
-  server: 136.176.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇷🇺 俄罗斯 (Russia) 07 - wangyu
+  type: ss
+  server: 136.176.124.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -125,9 +97,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 05 - wangyu
   - 🇷🇺 俄罗斯 (Russia) 06 - wangyu
   - 🇷🇺 俄罗斯 (Russia) 07 - wangyu
-  - 🇷🇺 俄罗斯 (Russia) 08 - wangyu
-  - 🇷🇺 俄罗斯 (Russia) 09 - wangyu
-  - 🇷🇺 俄罗斯 (Russia) 10 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -140,8 +109,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 05 - wangyu
   - 🇷🇺 俄罗斯 (Russia) 06 - wangyu
   - 🇷🇺 俄罗斯 (Russia) 07 - wangyu
-  - 🇷🇺 俄罗斯 (Russia) 08 - wangyu
-  - 🇷🇺 俄罗斯 (Russia) 09 - wangyu
-  - 🇷🇺 俄罗斯 (Russia) 10 - wangyu
 rules:
 - MATCH,PROXIES

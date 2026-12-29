@@ -29,24 +29,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇱 IL 04 - wangyu
-  type: vmess
-  server: 169.150.248.97
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇱 IL 05 - wangyu
-  type: ss
-  server: 169.150.248.97
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -55,8 +37,6 @@ proxy-groups:
   - 🇮🇱 IL 01 - wangyu
   - 🇮🇱 IL 02 - wangyu
   - 🇮🇱 IL 03 - wangyu
-  - 🇮🇱 IL 04 - wangyu
-  - 🇮🇱 IL 05 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -65,7 +45,5 @@ proxy-groups:
   - 🇮🇱 IL 01 - wangyu
   - 🇮🇱 IL 02 - wangyu
   - 🇮🇱 IL 03 - wangyu
-  - 🇮🇱 IL 04 - wangyu
-  - 🇮🇱 IL 05 - wangyu
 rules:
 - MATCH,PROXIES
