@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇬 BG 01 - wangyu
-  type: ss
-  server: 82.22.99.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇬 BG 02 - wangyu
   type: vmess
   server: 82.22.99.17
   port: 1270
@@ -22,7 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.22.99.17
-- name: 🇧🇬 BG 03 - wangyu
+- name: 🇧🇬 BG 02 - wangyu
   type: vmess
   server: 82.22.99.15
   port: 11371
@@ -33,6 +26,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.22.99.15
+- name: 🇧🇬 BG 03 - wangyu
+  type: ss
+  server: 82.22.99.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
