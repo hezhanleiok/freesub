@@ -5,49 +5,63 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - wangyu
-  type: vmess
-  server: 104.17.215.148
+  type: vless
+  server: 188.114.96.3
   port: 443
-  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 02 - wangyu
+  type: vless
+  server: lay-prairie-corporation-lines.trycloudflare.com
+  port: 443
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: lay-prairie-corporation-lines.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /AXiiovrXQp
+    headers:
+      Host: lay-prairie-corporation-lines.trycloudflare.com
+- name: 🌐 其他地区 (Other) 03 - wangyu
+  type: vmess
+  server: 172.64.155.209
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: raising-brunette-pointing-orbit.trycloudflare.com
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /e6b39bae-ee37-4565-b8af-8bb35189013b-vmess
+    path: /lMnsZUN4/
     headers:
-      Host: raising-brunette-pointing-orbit.trycloudflare.com
-- name: 🌐 其他地区 (Other) 02 - wangyu
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 04 - wangyu
   type: vless
-  server: 188.114.99.137
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: 104.19.0.1
+  port: 443
+  uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: site.check-looks.space
+  servername: orc.a56.me
   network: ws
   ws-opts:
-    path: /?TELEGRAM--canfingV2rayNG--canfingV2rayNG--canfingV2rayNG--canfingV2rayNG?ed=2560
+    path: /cdnws
     headers:
-      Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 03 - wangyu
-  type: vless
-  server: 188.114.99.137
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: site.check-looks.space
+      Host: orc.a56.me
 proxy-groups:
 - name: PROXIES
   type: select
@@ -56,6 +70,7 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - wangyu
   - 🌐 其他地区 (Other) 02 - wangyu
   - 🌐 其他地区 (Other) 03 - wangyu
+  - 🌐 其他地区 (Other) 04 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -64,5 +79,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - wangyu
   - 🌐 其他地区 (Other) 02 - wangyu
   - 🌐 其他地区 (Other) 03 - wangyu
+  - 🌐 其他地区 (Other) 04 - wangyu
 rules:
 - MATCH,PROXIES

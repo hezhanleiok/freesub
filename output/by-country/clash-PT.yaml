@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇹 PT 01 - wangyu
+  type: ss
+  server: 185.231.233.146
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇹 PT 02 - wangyu
   type: vmess
   server: 185.222.203.17
   port: 1270
@@ -15,13 +22,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 185.222.203.17
-- name: 🇵🇹 PT 02 - wangyu
-  type: ss
-  server: 185.231.233.146
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
