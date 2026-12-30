@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇾 MY 01 - wangyu
+  type: ss
+  server: 152.233.3.33
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇾 MY 02 - wangyu
   type: vmess
   server: 152.233.3.33
   port: 1270
@@ -15,13 +22,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇾 MY 02 - wangyu
-  type: ss
-  server: 151.244.14.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇲🇾 MY 03 - wangyu
   type: vmess
   server: 151.244.14.17
@@ -34,13 +34,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇲🇾 MY 04 - wangyu
-  type: ss
-  server: 152.233.3.33
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇾 MY 05 - wangyu
   type: vmess
   server: 151.244.14.17
   port: 1270
@@ -50,7 +43,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
+- name: 🇲🇾 MY 05 - wangyu
+  type: ss
+  server: 151.244.14.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇲🇾 MY 06 - wangyu
   type: vmess
   server: 151.244.14.8
@@ -61,7 +61,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.14.8
+  servername: ''
 - name: 🇲🇾 MY 07 - wangyu
   type: ss
   server: 151.244.14.9
@@ -90,6 +90,17 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: 151.244.14.8
+- name: 🇲🇾 MY 10 - wangyu
+  type: vmess
+  server: 151.244.14.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
 proxy-groups:
 - name: PROXIES
@@ -105,6 +116,7 @@ proxy-groups:
   - 🇲🇾 MY 07 - wangyu
   - 🇲🇾 MY 08 - wangyu
   - 🇲🇾 MY 09 - wangyu
+  - 🇲🇾 MY 10 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -119,5 +131,6 @@ proxy-groups:
   - 🇲🇾 MY 07 - wangyu
   - 🇲🇾 MY 08 - wangyu
   - 🇲🇾 MY 09 - wangyu
+  - 🇲🇾 MY 10 - wangyu
 rules:
 - MATCH,PROXIES

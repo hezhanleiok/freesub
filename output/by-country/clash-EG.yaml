@@ -16,24 +16,13 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇪🇬 EG 02 - wangyu
-  type: vmess
-  server: 87.83.235.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇪🇬 EG 03 - wangyu
   type: ss
   server: 87.83.235.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇪🇬 EG 04 - wangyu
+- name: 🇪🇬 EG 03 - wangyu
   type: vmess
   server: 87.83.235.17
   port: 1270
@@ -44,6 +33,50 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 87.83.235.17
+- name: 🇪🇬 EG 04 - wangyu
+  type: vmess
+  server: 87.83.235.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇪🇬 EG 05 - wangyu
+  type: vmess
+  server: 87.83.235.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇪🇬 EG 06 - wangyu
+  type: vmess
+  server: 87.83.235.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇪🇬 EG 07 - wangyu
+  type: vmess
+  server: 87.83.235.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,6 +86,9 @@ proxy-groups:
   - 🇪🇬 EG 02 - wangyu
   - 🇪🇬 EG 03 - wangyu
   - 🇪🇬 EG 04 - wangyu
+  - 🇪🇬 EG 05 - wangyu
+  - 🇪🇬 EG 06 - wangyu
+  - 🇪🇬 EG 07 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +98,8 @@ proxy-groups:
   - 🇪🇬 EG 02 - wangyu
   - 🇪🇬 EG 03 - wangyu
   - 🇪🇬 EG 04 - wangyu
+  - 🇪🇬 EG 05 - wangyu
+  - 🇪🇬 EG 06 - wangyu
+  - 🇪🇬 EG 07 - wangyu
 rules:
 - MATCH,PROXIES
