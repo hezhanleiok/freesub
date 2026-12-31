@@ -13,6 +13,18 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇻🇳 VN 02 - wangyu
+  type: vless
+  server: 103.163.24.22
+  port: 56026
+  uuid: a1f0cbb8-c74a-4c27-b881-7b14d96aece1
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇻🇳 VN 03 - wangyu
   type: ss
   server: 123.31.38.177
   port: 19999
@@ -26,6 +38,7 @@ proxy-groups:
   - AUTO
   - 🇻🇳 VN 01 - wangyu
   - 🇻🇳 VN 02 - wangyu
+  - 🇻🇳 VN 03 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -33,5 +46,6 @@ proxy-groups:
   proxies:
   - 🇻🇳 VN 01 - wangyu
   - 🇻🇳 VN 02 - wangyu
+  - 🇻🇳 VN 03 - wangyu
 rules:
 - MATCH,PROXIES

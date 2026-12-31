@@ -5,35 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇴 CO 01 - wangyu
-  type: ss
-  server: 78.105.114.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇴 CO 02 - wangyu
-  type: vmess
-  server: 78.105.114.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇴 CO 03 - wangyu
-  type: vmess
-  server: 78.105.114.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇴 CO 04 - wangyu
   type: vmess
   server: 78.105.114.15
   port: 11371
@@ -44,6 +15,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇨🇴 CO 02 - wangyu
+  type: ss
+  server: 78.105.114.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇴 CO 03 - wangyu
+  type: ss
+  server: 78.105.114.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -52,7 +37,6 @@ proxy-groups:
   - 🇨🇴 CO 01 - wangyu
   - 🇨🇴 CO 02 - wangyu
   - 🇨🇴 CO 03 - wangyu
-  - 🇨🇴 CO 04 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -61,6 +45,5 @@ proxy-groups:
   - 🇨🇴 CO 01 - wangyu
   - 🇨🇴 CO 02 - wangyu
   - 🇨🇴 CO 03 - wangyu
-  - 🇨🇴 CO 04 - wangyu
 rules:
 - MATCH,PROXIES

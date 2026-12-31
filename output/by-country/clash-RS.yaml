@@ -28,7 +28,7 @@ proxies:
   servername: ''
 - name: 🇷🇸 RS 03 - wangyu
   type: vmess
-  server: 87.86.210.15
+  server: 87.86.210.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -48,6 +48,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇷🇸 RS 05 - wangyu
+  type: vmess
+  server: 87.86.210.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇷🇸 RS 06 - wangyu
+  type: vmess
+  server: 87.86.210.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,6 +79,8 @@ proxy-groups:
   - 🇷🇸 RS 02 - wangyu
   - 🇷🇸 RS 03 - wangyu
   - 🇷🇸 RS 04 - wangyu
+  - 🇷🇸 RS 05 - wangyu
+  - 🇷🇸 RS 06 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -66,5 +90,7 @@ proxy-groups:
   - 🇷🇸 RS 02 - wangyu
   - 🇷🇸 RS 03 - wangyu
   - 🇷🇸 RS 04 - wangyu
+  - 🇷🇸 RS 05 - wangyu
+  - 🇷🇸 RS 06 - wangyu
 rules:
 - MATCH,PROXIES
