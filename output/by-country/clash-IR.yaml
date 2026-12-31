@@ -31,15 +31,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: v5p.sabermusic.ir
-- name: 🇮🇷 IR 04 - wangyu
-  type: vless
-  server: 5.61.28.51
-  port: 443
-  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v5p.sabermusic.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -48,7 +39,6 @@ proxy-groups:
   - 🇮🇷 IR 01 - wangyu
   - 🇮🇷 IR 02 - wangyu
   - 🇮🇷 IR 03 - wangyu
-  - 🇮🇷 IR 04 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -57,6 +47,5 @@ proxy-groups:
   - 🇮🇷 IR 01 - wangyu
   - 🇮🇷 IR 02 - wangyu
   - 🇮🇷 IR 03 - wangyu
-  - 🇮🇷 IR 04 - wangyu
 rules:
 - MATCH,PROXIES
