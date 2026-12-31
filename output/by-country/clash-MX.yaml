@@ -16,6 +16,13 @@ proxies:
   skip-cert-verify: true
   servername: None
 - name: 🇲🇽 MX 02 - wangyu
+  type: ss
+  server: 151.242.20.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 03 - wangyu
   type: vmess
   server: 151.242.20.17
   port: 1270
@@ -26,40 +33,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇲🇽 MX 03 - wangyu
-  type: vmess
-  server: 151.242.20.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇲🇽 MX 04 - wangyu
-  type: vmess
-  server: 151.242.20.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.20.33
-- name: 🇲🇽 MX 05 - wangyu
-  type: vmess
-  server: 151.242.20.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇲🇽 MX 06 - wangyu
   type: vmess
   server: 151.242.20.26
   port: 1270
@@ -70,7 +44,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇲🇽 MX 07 - wangyu
+- name: 🇲🇽 MX 05 - wangyu
   type: vmess
   server: 151.242.20.6
   port: 11371
@@ -81,13 +55,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇲🇽 MX 08 - wangyu
-  type: ss
-  server: 151.242.20.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇲🇽 MX 06 - wangyu
+  type: vmess
+  server: 151.242.20.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇲🇽 MX 07 - wangyu
+  type: vmess
+  server: 151.242.20.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -100,7 +89,6 @@ proxy-groups:
   - 🇲🇽 MX 05 - wangyu
   - 🇲🇽 MX 06 - wangyu
   - 🇲🇽 MX 07 - wangyu
-  - 🇲🇽 MX 08 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -113,6 +101,5 @@ proxy-groups:
   - 🇲🇽 MX 05 - wangyu
   - 🇲🇽 MX 06 - wangyu
   - 🇲🇽 MX 07 - wangyu
-  - 🇲🇽 MX 08 - wangyu
 rules:
 - MATCH,PROXIES

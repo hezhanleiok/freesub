@@ -6,25 +6,32 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - wangyu
   type: vless
-  server: s.vnexjet.ir
-  port: 9443
-  uuid: VnexVpn
+  server: f-input-1.kryvento.ir
+  port: 443
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: s.vnexjet.ir
+  servername: f-output-1.kryvento.ir
 - name: 🇫🇮 FI 02 - wangyu
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
+- name: 🇫🇮 FI 03 - wangyu
   type: vmess
-  server: 107.149.35.17
-  port: 1270
+  server: 107.149.35.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇫🇮 FI 03 - wangyu
+  servername: ''
+- name: 🇫🇮 FI 04 - wangyu
   type: vless
   server: s.vnexjet.ir
   port: 9443
@@ -33,13 +40,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: s.vnexjet.ir
-- name: 🇫🇮 FI 04 - wangyu
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
 - name: 🇫🇮 FI 05 - wangyu
   type: vmess
   server: 107.149.35.6
@@ -51,6 +51,26 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇫🇮 FI 06 - wangyu
+  type: vmess
+  server: 107.149.35.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇫🇮 FI 07 - wangyu
+  type: vless
+  server: s.vnexjet.ir
+  port: 9443
+  uuid: VnexVpn
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: s.vnexjet.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -61,6 +81,8 @@ proxy-groups:
   - 🇫🇮 FI 03 - wangyu
   - 🇫🇮 FI 04 - wangyu
   - 🇫🇮 FI 05 - wangyu
+  - 🇫🇮 FI 06 - wangyu
+  - 🇫🇮 FI 07 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -71,5 +93,7 @@ proxy-groups:
   - 🇫🇮 FI 03 - wangyu
   - 🇫🇮 FI 04 - wangyu
   - 🇫🇮 FI 05 - wangyu
+  - 🇫🇮 FI 06 - wangyu
+  - 🇫🇮 FI 07 - wangyu
 rules:
 - MATCH,PROXIES
