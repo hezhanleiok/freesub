@@ -27,21 +27,6 @@ proxies:
   udp: true
 - name: 🇰🇿 KZ 03 - wangyu
   type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: 🇰🇿 KZ 04 - wangyu
-  type: vmess
   server: 136.176.125.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -59,7 +44,6 @@ proxy-groups:
   - 🇰🇿 KZ 01 - wangyu
   - 🇰🇿 KZ 02 - wangyu
   - 🇰🇿 KZ 03 - wangyu
-  - 🇰🇿 KZ 04 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -68,6 +52,5 @@ proxy-groups:
   - 🇰🇿 KZ 01 - wangyu
   - 🇰🇿 KZ 02 - wangyu
   - 🇰🇿 KZ 03 - wangyu
-  - 🇰🇿 KZ 04 - wangyu
 rules:
 - MATCH,PROXIES
