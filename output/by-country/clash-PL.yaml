@@ -5,6 +5,24 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - wangyu
+  type: ss
+  server: 84.20.4.84
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇱 PL 02 - wangyu
+  type: vmess
+  server: 178.95.224.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇵🇱 PL 03 - wangyu
   type: vless
   server: 82.41.188.67
   port: 443
@@ -16,7 +34,7 @@ proxies:
     public-key: N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc
   servername: 9adc8ft.pl14.hopnode.icu
   client-fingerprint: firefox
-- name: 🇵🇱 PL 02 - wangyu
+- name: 🇵🇱 PL 04 - wangyu
   type: vmess
   server: 178.95.224.6
   port: 11371
@@ -27,7 +45,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇱 PL 03 - wangyu
+- name: 🇵🇱 PL 05 - wangyu
+  type: ss
+  server: 178.95.224.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇱 PL 06 - wangyu
   type: vmess
   server: 178.95.224.8
   port: 1270
@@ -38,31 +63,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇵🇱 PL 04 - wangyu
-  type: vmess
-  server: 178.95.224.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇵🇱 PL 05 - wangyu
-  type: ss
-  server: 84.20.4.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇱 PL 06 - wangyu
-  type: ss
-  server: 178.95.224.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select

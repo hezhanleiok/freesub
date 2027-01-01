@@ -6,21 +6,14 @@ log-level: info
 proxies:
 - name: 🇵🇹 PT 01 - wangyu
   type: ss
-  server: 185.222.203.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇹 PT 02 - wangyu
-  type: ss
   server: 185.231.233.146
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇵🇹 PT 03 - wangyu
+- name: 🇵🇹 PT 02 - wangyu
   type: vmess
-  server: 185.222.203.17
+  server: 185.231.233.146
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -28,7 +21,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 185.222.203.17
+  servername: ''
+- name: 🇵🇹 PT 03 - wangyu
+  type: ss
+  server: 185.222.203.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇵🇹 PT 04 - wangyu
   type: vmess
   server: 185.222.203.17
@@ -42,7 +42,7 @@ proxies:
   servername: None
 - name: 🇵🇹 PT 05 - wangyu
   type: vmess
-  server: 185.231.233.146
+  server: 185.222.203.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -50,7 +50,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 185.222.203.17
 proxy-groups:
 - name: PROXIES
   type: select
