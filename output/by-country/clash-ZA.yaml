@@ -5,12 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇿🇦 ZA 01 - wangyu
-  type: ss
-  server: 217.217.207.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 217.217.207.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 217.217.207.8
 - name: 🇿🇦 ZA 02 - wangyu
   type: vmess
   server: 217.217.207.15
@@ -23,16 +27,12 @@ proxies:
   skip-cert-verify: true
   servername: 217.217.207.15
 - name: 🇿🇦 ZA 03 - wangyu
-  type: vmess
-  server: 217.217.207.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 102.37.156.224
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 217.217.207.17
 - name: 🇿🇦 ZA 04 - wangyu
   type: vmess
   server: 217.217.207.17
@@ -46,14 +46,14 @@ proxies:
   servername: ''
 - name: 🇿🇦 ZA 05 - wangyu
   type: ss
-  server: 102.37.156.224
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
+  server: 217.217.207.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇿🇦 ZA 06 - wangyu
   type: vmess
-  server: 217.217.207.8
+  server: 217.217.207.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -61,7 +61,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 217.217.207.8
+  servername: 217.217.207.17
 proxy-groups:
 - name: PROXIES
   type: select
