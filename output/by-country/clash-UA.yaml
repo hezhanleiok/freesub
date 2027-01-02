@@ -5,38 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 UA 01 - wangyu
-  type: ss
-  server: 178.93.231.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇦 UA 02 - wangyu
-  type: vmess
-  server: 178.93.231.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇺🇦 UA 03 - wangyu
-  type: ss
-  server: 178.93.231.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇦 UA 04 - wangyu
-  type: ss
-  server: 178.93.231.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇦 UA 05 - wangyu
   type: vmess
   server: 178.94.237.8
   port: 1270
@@ -47,7 +15,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇺🇦 UA 06 - wangyu
+- name: 🇺🇦 UA 02 - wangyu
+  type: ss
+  server: 178.93.231.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 03 - wangyu
+  type: ss
+  server: 178.93.231.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 04 - wangyu
+  type: ss
+  server: 178.93.231.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 05 - wangyu
   type: vmess
   server: 178.93.231.8
   port: 1270
@@ -68,7 +57,6 @@ proxy-groups:
   - 🇺🇦 UA 03 - wangyu
   - 🇺🇦 UA 04 - wangyu
   - 🇺🇦 UA 05 - wangyu
-  - 🇺🇦 UA 06 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -79,6 +67,5 @@ proxy-groups:
   - 🇺🇦 UA 03 - wangyu
   - 🇺🇦 UA 04 - wangyu
   - 🇺🇦 UA 05 - wangyu
-  - 🇺🇦 UA 06 - wangyu
 rules:
 - MATCH,PROXIES

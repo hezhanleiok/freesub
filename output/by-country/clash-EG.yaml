@@ -6,17 +6,6 @@ log-level: info
 proxies:
 - name: 🇪🇬 EG 01 - wangyu
   type: vmess
-  server: 87.83.235.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇪🇬 EG 02 - wangyu
-  type: vmess
   server: 87.83.235.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -32,13 +21,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇪🇬 EG 01 - wangyu
-  - 🇪🇬 EG 02 - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇪🇬 EG 01 - wangyu
-  - 🇪🇬 EG 02 - wangyu
 rules:
 - MATCH,PROXIES

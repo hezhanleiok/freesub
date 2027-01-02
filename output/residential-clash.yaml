@@ -26,6 +26,20 @@ proxies:
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
     headers:
       Host: www.bing.com
+- name: 🇫🇷 法国 (France) 03 (家宽) - wangyu
+  type: vless
+  server: 185.126.66.96
+  port: 24450
+  uuid: cefdbe02-105f-4b6c-89ec-dffae73de9a6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 84-38-184-32.sslip.io
+  network: ws
+  ws-opts:
+    path: /region-2
+    headers:
+      Host: 84-38-184-32.sslip.io
 proxy-groups:
 - name: PROXIES
   type: select
@@ -33,6 +47,7 @@ proxy-groups:
   - AUTO
   - 🇱🇺 LU 01 (家宽) - wangyu
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - wangyu
+  - 🇫🇷 法国 (France) 03 (家宽) - wangyu
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -40,5 +55,6 @@ proxy-groups:
   proxies:
   - 🇱🇺 LU 01 (家宽) - wangyu
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - wangyu
+  - 🇫🇷 法国 (France) 03 (家宽) - wangyu
 rules:
 - MATCH,PROXIES
